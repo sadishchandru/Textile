@@ -1,0 +1,159 @@
+<% include ../../partials/header %>
+<% include ../../partials/page-headers/company-profile%>
+<% include ../../partials/sidebar%>
+<!-- Main Content -->
+<div class="main-content d-flex justify-content-center align-items-center">
+    <div class="container-fluid">
+        <!-- Main Content -->
+        <div class="row">
+            <div class="col-12">
+                <!-- Card -->
+                <div class="card bg-transparent">
+                    <!-- Contact Header -->
+                    <div
+                        class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                        <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                            <!-- Add New Contact Btn -->
+                            <div class="add-new-contact mr-20">
+                                <h4 label class="font-20">RAW Product / Size / Colour</h4>
+                            </div>
+                            <!-- End Add New Contact Btn -->
+                            <!-- Search Form -->
+                            <div class="search-form flex-grow">
+                                <div class="theme-input-group style--two">
+                                    <input id="dt-raw-products-search-input" type="text" class="theme-input-style"
+                                        placeholder="Search Here">
+                                    <button type="button"><img src="/public/assets/img/svg/search-icon.svg" alt=""
+                                            class="svg"></button>
+                                </div>
+                                <!-- End Search Form -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col col-lg-12">
+                <!-- Base Control -->
+                <div class="form-element base-control mb-30">
+                    <!-- FINISHED PRODUCTS -->
+                    <div class="table-responsive">
+                        <!-- Invoice List Table -->
+                        <table id="dt-raw-products"
+                            class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Product Name</th>
+                                    <th>Size Name</th>
+                                    <th>Colour Name</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                        </table>
+                        <!-- End Invoice List Table -->
+                        <!-- End Form Group -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-12">
+                <!-- Input States -->
+                <div class="form-element base-control mb-30">
+                    <!-- Form -->
+                    <form class="needs-validation" novalidate>
+                        <!-- Form Group -->
+                        <input class="d-none" type="text" id="ID" name="ID">
+                        <div class="form-group mb-4">
+                            <label for="ProductName" class="mb-2 black bold">
+                                Product Name
+                            </label>
+                            <input type="text" class="theme-input-style" id="ProductName" name="ProductName"
+                                placeholder="Type your  Product Name  here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="SizeName" class="mb-2 black bold">Size Name</label>
+                            <input type="text" class="theme-input-style" id="SizeName" name="SizeName"
+                                placeholder="Type your Size name here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ColourName" class="mb-2 black bold">
+                                Colour Name
+                            </label>
+                            <input type="text" class="theme-input-style" id="ColourName" name="ColourName"
+                                placeholder="Type  Colour Name ">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Button Group -->
+                        <div class="button-group pt-1">
+                            <button type="submit" class="btn long">Submit</button>
+                            <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                        </div>
+                        <!-- End Button Group -->
+                    </form>
+                    <!-- End Form -->
+                </div>
+            </div>
+            <% include ../../partials/footer%>
+            <% include ../../partials/page-footers/products/product-master%>
+            <% include ../../partials/reports/footer%>
+<!--
+            <script>
+                $(document).ready(function () {
+                    $('#dt-product-master').DataTable({
+                        "paging": false,
+                        "footerCallback": function (row, data, start, end, display) {
+                            var api = this.api(),
+                                data;
+
+                            // Remove the formatting to get integer data for summation
+                            var intVal = function (i) {
+                                return typeof i === 'string' ? i.replace(/[\$,]/g, '') * 1 :
+                                    typeof i === 'number' ? i : 0;
+                            };
+                            var issuedQTYtotal = api.column(7).data().reduce(function (a, b) {
+                                return intVal(a) + intVal(b);
+                            }, 0);
+                            var issuedWTtotal = api.column(8).data().reduce(function (a, b) {
+                                return intVal(a) + intVal(b);
+                            }, 0);
+                            var excessTotal = api.column(16).data().reduce(function (a, b) {
+                                return intVal(a) + intVal(b);
+                            }, 0);
+                            var shortageTotal = api.column(17).data().reduce(function (a, b) {
+                                return intVal(a) + intVal(b);
+                            }, 0);
+
+                            // $(api.column(0).footer()).html('Total');
+                            // $(api.column(7).footer()).html(issuedQTYtotal);
+                            // $('#chart-issuedQty').html(issuedQTYtotal);
+                            // $(api.column(8).footer()).html(issuedWTtotal.toFixed(3));
+                            // $('#chart-issuedweight').html(issuedWTtotal.toFixed(3));
+                            // $(api.column(16).footer()).html(excessTotal.toFixed(3));
+                            // $(api.column(17).footer()).html(shortageTotal.toFixed(3));
+                        }
+                    });
+
+                    // Todo: Add search design
+                    // $('#dt-daily-given-report_filter').addClass('theme-input-group');
+                    // $('#dt-daily-given-report_filter label input').addClass('theme-input-style');
+
+                });
+            </script>
+-->

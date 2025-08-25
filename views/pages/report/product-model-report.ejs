@@ -1,0 +1,108 @@
+<% include ../../partials/header %>
+    <% include ../../partials/page-headers/company-profile%>
+        <% include ../../partials/sidebar%>
+            <!-- Main Content -->
+            <div class="main-content d-flex justify-content-center align-items-center">
+                <div class="container-fluid">
+                    <!-- Main Content -->
+                    <div class="row">
+                        <div class="col-12">
+                            <!-- Card -->
+                            <div class="card bg-transparent">
+                                <!-- Contact Header -->
+                                <div
+                                    class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                                    <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                                        <!-- Add New Contact Btn -->
+                                        <div class="add-new-contact mr-20">
+                                            <h4 label class="font-20">Product Model</h4>
+                                        </div>
+                                        <!-- End Add New Contact Btn -->
+
+                                        <!-- Search Form -->
+                                        <div class="search-form flex-grow">
+                                            <div class="theme-input-group style--two">
+                                                <input id="dt-product-model-search-input" type="text"
+                                                    class="theme-input-style" placeholder="Search Here">
+                                                <button type="button"><img src="/public/assets/img/svg/search-icon.svg"
+                                                        alt="" class="svg"></button>
+                                            </div>
+                                            <!-- End Search Form -->
+                                        </div>
+
+                                        <!-- Start Date Form -->
+                                        <div class="dashboard-date style--two">
+                                            <span class="input-group-addon">
+                                                <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                            </span>
+                                            <input id="dt-product-model-from-date" autocomplete="off" type="text"
+                                                name="StartDate" placeholder="Start Date" required />
+                                            <div class="invalid-feedback">
+                                                Oops! Not a valid information
+                                            </div>
+                                        </div>
+                                        <!-- End Date End -->
+                                    </div>
+                                    <!-- Start Date Form -->
+                                    <div class="dashboard-date style--two">
+                                        <span class="input-group-addon">
+                                            <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                        </span>
+                                        <input id="dt-product-model-to-date" autocomplete="off" type="text"
+                                            name="EndDate" placeholder="End Date" required />
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Date End -->
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col col-lg-12">
+                                    <!-- Base Control -->
+                                    <div class="form-element base-control mb-30">
+                                        <div class="table-responsive">
+                                            <!-- Invoice List Table -->
+                                            <table id="dt-product-model"
+                                                class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Date</th>
+                                                        <th>Raw Material Type</th>
+                                                        <th>Raw Material Name</th>
+                                                        <th>Product Name</th>
+                                                        <th>Model Code</th>
+                                                        <th>Model Name</th>
+                                                        <th>Product Size</th>
+                                                        <th>Raw Material Stock</th>
+                                                        <th>Required Raw Material Weight / Item</th>
+                                                        <th>Wages For One Product Model</th>
+                                                        <!-- <th>Actions</th> -->
+                                                    </tr>
+                                                </thead>
+                                                <tfoot>
+                                                    <tr>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                        <th></th>
+                                                    </tr>
+                                                </tfoot>
+                                            </table>
+                                            <!-- End Invoice List Table -->
+                                            <!-- End Form Group -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <% include ../../partials/footer%>
+                                <% include ../../partials/page-footers/reports/product-model-report%>
+                                    <% include ../../partials/reports/footer%>

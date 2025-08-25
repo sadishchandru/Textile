@@ -1,0 +1,92 @@
+<!-- ======= BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+<script src="/public/assets/plugins/jquery-ui/jquery-ui.min.js"></script>
+<script src="/public/assets/plugins/moment/moment.min.js"></script>
+<script src="/public/assets/plugins/datepicker/datepicker.min.js"></script>
+<script src="/public/assets/plugins/timepicker/jquery.timepicker.min.js"></script>
+<script src="/public/assets/plugins/daterangepicker/daterangepicker.js"></script>
+
+<script src="/public/assets/plugins/datepicker/i18n/datepicker.en.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-ar.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-fr.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-he.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-zh-TW.js"></script>
+
+<script src="/public/assets/plugins/datepicker/custom-form-datepicker.js"></script>
+
+<!-- ======= End BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+
+<script>
+   // Example starter JavaScript for disabling form submissions if there are invalid fields
+   (function () {
+      'use strict'
+      window.addEventListener('load', function () {
+
+         // Datatables Start
+         let ClientCompanyProfileDTcolumns = [
+            { "data": "MainCompanyName" },
+            { "data": "ClientCompanyCode" },
+            { "data": "ClientCompanyName" },
+            { "data": "ClientCompanyTelephone" },
+            { "data": "ClientCompanyEmail" }
+         ];
+         datatablesFunction("#dt-client-company-profile", '#dt-client-company-profile-search-input', 'clientcompanymasterinfodatatables', ClientCompanyProfileDTcolumns, 'clientcompanymasterinfo');
+         // Datatables End
+
+
+         // Fetch all the forms we want to apply custom Bootstrap validation styles to
+         var forms = document.querySelectorAll('.needs-validation')
+
+         // Loop over them and prevent submission
+         Array.prototype.slice.call(forms)
+            .forEach(function (form) {
+               form.addEventListener('submit', function (event) {
+                  if (!form.checkValidity()) {
+                     console.log("Error")
+                     event.preventDefault()
+                     event.stopPropagation()
+                  } else {
+                     console.log("Success"); event.preventDefault()
+                     let data = $(this).serialize();
+                     let isUpdate = $('#ID').val() ? $('#ID').val() : false;
+                     // axios.post(API_URL+'clientbankinfo', data)
+
+                     axios({
+                        method: isUpdate ? 'PUT' : 'POST',
+                        url: API_URL+ (isUpdate ? 'clientcompanymasterinfo/'+isUpdate:'clientcompanymasterinfo'),
+                        headers: {
+                           'Content-Type': API_CONTENT_TYPE,
+                           'Authorization': 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+                        },
+                        data: data
+                     })
+                        .then(function (response) {
+                           console.log(JSON.stringify(response.data));
+                           Swal.fire({ title: (isUpdate ? "Updated!": "Saved!"), text: "Client Company Profile has been "+(isUpdate ? "Updated!": "Saved!"), type: "success", confirmButtonClass: "btn long", buttonsStyling: !1 })
+                           .then(function (t) {
+                              location.reload();
+                           });
+                        })
+                        .catch(function (error) {
+                           console.log(error);
+                           Swal.fire({ title: "Error!", text: "Internal server error!", type: "error", confirmButtonClass: "btn long", buttonsStyling: !1 });
+                        });
+                  }
+
+                  form.classList.add('was-validated')
+               }, false)
+            })
+
+	//Main Company Name 
+	let mainCompanyNameOnlicks = function (node, a, item, event) {
+		// console.log('customerCodeOnlicks function triggered');
+      $('#MainCompanyDirectorName').val(item.CAuthorName); 
+	}
+	typeaheadFunction('#MainCompanyName', null, 'companymasterinfo', 'ComName', [], mainCompanyNameOnlicks);
+	// 
+	// End Main Company Name 
+
+
+
+      });
+   })()
+</script>

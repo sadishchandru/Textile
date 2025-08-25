@@ -1,0 +1,209 @@
+<!-- Sidebar -->
+<nav class="sidebar" data-trigger="scrollbar">
+   <!-- Sidebar Header -->
+   <div class="sidebar-header d-none d-lg-block">
+      <!-- Sidebar Toggle Pin Button -->
+      <div class="sidebar-toogle-pin">
+         <i class="ti-menu"></i>
+      </div>
+      <!-- End Sidebar Toggle Pin Button -->
+   </div>
+   <!-- End Sidebar Header -->
+
+   <!-- Sidebar Body -->
+   <div class="sidebar-body">
+      <!-- Nav -->
+      <ul class="nav">
+         <li class="nav-category">Company Profile</li>
+         <li class="<%= page_name=='company-main-profile' ? 'active' : ''%>">
+            <a href="/company/profile">
+               <i class="ti-folder"></i>
+               <span class="link-title">Main Company</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='company-client-profile' ? 'active' : ''%>">
+            <a href="/company/client-profile">
+               <i class="ti-layers"></i>
+               <span class="link-title">Client Company</span>
+            </a>
+         </li>
+         <!-- End Sub Menu -->
+         <li class="<%= page_name=='company-sub-client-profile' ? 'active' : ''%>">
+            <a href="/company/sub-client-profile">
+               <i class="ti-pencil-alt"></i>
+               <span class="link-title">Sub Client Company</span>
+            </a>
+            <!-- End Sub Menu -->
+         </li>
+         <li class="nav-category">Banking Info..</li>
+         <li class="<%= page_name=='banking-main-company' ? 'active' : ''%>">
+            <a href="/banking/main-company">
+               <i class="material-icons">account_balance</i>
+               <span class="link-title">Main Company Bank</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='banking-client-company' ? 'active' : ''%>">
+            <a href="/banking/client-company">
+               <i class="material-icons">account_balance</i>
+               <span class="link-title">Client Company Bank</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='banking-sub-client-company' ? 'active' : ''%>">
+            <a href="/banking/sub-client-company">
+               <i class="material-icons">account_balance</i>
+               <span class="link-title">Sub Client Company Bank</span>
+            </a>
+         </li>
+         <!-- <li class="<%= page_name=='banking-customer-banking' ? 'active' : ''%>">
+            <a href="/banking/customer-banking">
+               <i class="icofont-price"></i>
+               <span class="link-title">Customer Bank</span>
+            </a>
+         </li> -->
+
+         <li class="nav-category">Masters</li>
+
+         <li class="<%= page_name=='master-customer-details' ? 'active' : ''%>">
+            <a href="/master/customer-details">
+               <i class="material-icons">people</i>
+               <span class="link-title">Customers Details</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='master-employee-details' ? 'active' : ''%>">
+            <a href="/master/employee-details">
+               <i class="material-icons">person</i>
+               <span class="link-title">Employee Details</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='master-employee-details-new' ? 'active' : ''%>">
+            <a href="/master/employee-details-new">
+               <i class="material-icons">person</i>
+               <span class="link-title">Employee Details New</span>
+            </a>
+         </li>
+         <!-- <li class="<%= page_name=='master-material-details' ? 'active' : ''%>">
+            <a href="/master/material-details">
+               <i class="icofont-calendar"></i>
+               <span class="link-title">Material Details</span>
+            </a>
+         </li> -->
+         <li class="<%= page_name=='master-order-master' ? 'active' : ''%>">
+            <a href="/master/order-master">
+               <i class="material-icons">bookmark_border</i>
+               <span class="link-title">Order Master</span>
+            </a>
+         </li>
+
+         <li class="nav-category">Products</li>
+         <li class="<%= page_name=='products-raw-material' ? 'active' : ''%>">
+            <i class="material-icons">raw_on</i>
+            <a href="/products/raw-material">RAW Material</a>
+         </li>
+         <li class="<%= page_name=='products-product-master' ? 'active' : ''%>">
+            <i class="material-icons">production_quantity_limits</i>
+            <a href="/products/product-master">RAW Products</a>
+         </li>
+         <li class="<%= page_name=='products-product-model' ? 'active' : ''%>">
+            <i class="material-icons">production_quantity_limits</i>
+            <a href="/products/product-model">Product Model</a>
+         </li>
+         <!-- <li class="<%= page_name=='products-item-master' ? 'active' : ''%>">
+            <i class="material-icons">add_photo_alternate</i>
+            <a href="/products/item-master">Item Master</a>
+         </li> -->
+         <li class="<%= page_name=='products-finished-products' ? 'active' : ''%>">
+            <i class="material-icons">fact_check</i>
+            <a href="/products/finished-products">Finished Products</a>
+         </li>
+         <li class="<%= page_name=='products-incentive-products' ? 'active' : ''%>">
+            <i class="material-icons">flaky</i>
+            <a href="/products/incentive-products">Inventive Products</a>
+         </li>
+
+         <li class="nav-category">Job Allocation</li>
+
+         <li class="<%= page_name=='joballocation-delivery-chellans' ? 'active' : ''%>">
+            <a href="/allocation/delivery-chellan">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">Delivery Challan</span>
+            </a>
+         </li>
+         <!-- <li class="<%= page_name=='joballocation-delivery-chellan-list' ? 'active' : ''%>">
+            <a href="/allocation/delivery-chellan-list">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">Delivery Chellan List</span>
+            </a>
+         </li> -->
+         <li class="<%= page_name=='joballocation-job-giving' ? 'active' : ''%>">
+            <a href="/allocation/job-giving">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">Job Giving</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='joballocation-job-received' ? 'active' : ''%>">
+            <a href="/allocation/job-received">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">Job Received</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='joballocation-job-reallocation' ? 'active' : ''%>">
+            <a href="/allocation/job-reallocation">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">Job Reallocation</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='joballocation-direct-job-giving' ? 'active' : ''%>">
+            <a href="/allocation/direct-job-giving">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">Direct Job Given</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='joballocation-direct-job-received' ? 'active' : ''%>">
+            <a href="/allocation/direct-job-received">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">Direct Job Received</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='joballocation-direct-job-received-without-giving' ? 'active' : ''%>">
+            <a href="/allocation/direct-job-received-without-giving">
+               <i class="material-icons">add_photo_alternate</i>
+               <span class="link-title">D - J - R Without Giving</span>
+            </a>
+         </li>
+         <li class="nav-category">Reports</li>
+
+         <li class="<%= page_name=='reports-daily-given-report' ? 'active' : ''%>">
+            <a href="/report/daily-given-report">
+               <i class="icofont-calendar"></i>
+               <span class="link-title">Daily Given Report</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='reports-product-model-report' ? 'active' : ''%>">
+            <a href="/report/product-model-report">
+               <i class="icofont-calendar"></i>
+               <span class="link-title">Product Model Report</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='reports-daily-received-report' ? 'active' : ''%>">
+            <a href="/report/daily-received-report">
+               <i class="icofont-calendar"></i>
+               <span class="link-title">Daily Received Report</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='reports-order-report' ? 'active' : ''%>">
+            <a href="/report/order-report">
+               <i class="icofont-calendar"></i>
+               <span class="link-title">Order Report</span>
+            </a>
+         </li>
+         <li class="<%= page_name=='reports-rate-master' ? 'active' : ''%>">
+            <a href="/report/rate-master">
+               <i class="icofont-calendar"></i>
+               <span class="link-title">Rate Master Report</span>
+            </a>
+         </li>
+         <li>
+   </div>
+   <!-- End Sidebar Body -->
+</nav>
+<!-- End Sidebar -->

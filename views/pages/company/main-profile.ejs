@@ -1,0 +1,595 @@
+<% include ../../partials/header %>
+<% include ../../partials/page-headers/company-profile%>
+<% include ../../partials/sidebar%>
+<!-- Main Content -->
+<div class="main-content d-flex justify-content-center align-items-center">
+    <div class="container-fluid">
+        <!-- Main Content -->
+        <div class="row">
+            <div class="col-12">
+                <!-- Card -->
+                <div class="card bg-transparent">
+                    <!-- Contact Header -->
+                    <div
+                        class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                        <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                            <!-- Add New Contact Btn -->
+                            <div class="add-new-contact mr-20">
+                                <h4 label class="font-20">MAIN COMPANY INFORMATION</h4>
+                            </div>
+                            <!-- End Add New Contact Btn -->
+
+                            <!-- Search Form -->
+                            <div class="search-form flex-grow">
+                                <div class="theme-input-group style--two">
+                                    <input id="dt-company-main-profile-search-input" type="text" class="theme-input-style" placeholder="Search Here">
+                                    <button type="button"><img src="/public/assets/img/svg/search-icon.svg" alt=""
+                                        class="svg"></button>
+                                </div>
+                                <!-- End Search Form -->
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col col-lg-12">
+                <!-- Base Control -->
+                <div class="form-element base-control mb-30">
+                    <!-- FINISHED PRODUCTS -->
+                    <div class="table-responsive">
+                        <!-- Invoice List Table -->
+                        <table id="dt-company-main-profile"
+                            class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Company Code</th>
+                                    <th>Main Company Name</th>
+                                    <th>Director Name</th>
+                                    <th>Phone</th>
+                                    <th>Email</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                        </table>
+                        <!-- End Invoice List Table -->
+                        <!-- End Form Group -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <form class="needs-validation" novalidate>
+            <div class="row">
+                <div class="col-lg-6">
+                    <!-- Base Control -->
+                    <div class="form-element base-control mb-30">
+                        <h4 class="font-20 mb-4">MAIN COMPANY DETAILS
+                        </h4>
+                        <!-- Form -->
+                        <!-- <form action="#" method="POST"> -->
+                        <!-- Form Group -->
+                        <input type="text" class="theme-input-style d-none" id="ID" name="ID">
+                        <div class="form-group mb-4">
+                            <label for="ComCcode" class="mb-2 black bold">Company Code</label>
+                            <input type="text" class="theme-input-style" id="ComCcode" name="ComCcode"
+                                placeholder="Type your Company Code here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComName" class="mb-2 black bold">Company Name</label>
+                            <input type="text" class="theme-input-style" id="ComName" name="ComName"
+                                placeholder="Type your Company Name here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComOffAdd" class="mb-2 black bold">Office Address</label>
+                            <input type="text" class="theme-input-style" id="ComOffAdd" name="ComOffAdd"
+                                placeholder="Type your Office Addess here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="Comstate" class="mb-2 black bold">State</label>
+                            <input type="text" class="theme-input-style" id="Comstate" name="Comstate"
+                                placeholder="Type your State here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComStdCode" class="mb-2 black bold">STD Code</label>
+                            <input type="text" class="theme-input-style" id="ComStdCode" name="ComStdCode"
+                                placeholder="Type your STD Code here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComPhone" class="mb-2 black bold">Office Phone</label>
+                            <input type="tel" class="theme-input-style" id="ComPhone" name="ComPhone"
+                                placeholder="09 6548 6598">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label class="mb-2 font-14 black bold">Starting Date</label>
+                            <!-- Date Picker -->
+                            <div class="dashboard-date style--two">
+                                <span class="input-group-addon">
+                                    <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                </span>
+                                <input type="text" name="ComDatestart" id="ComDatestart" placeholder="Select Date" />
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Date Picker -->
+                        </div>
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComEmail" class="mb-2 black bold">Email Address</label>
+                            <input type="email" class="theme-input-style" id="ComEmail" name="ComEmail"
+                                placeholder="Type your email here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComWebsite" class="mb-2 black bold">Website</label>
+                            <input type="text" class="theme-input-style" id="ComWebsite" name="ComWebsite"
+                                placeholder="Enter your Website">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- Form Group -->
+                        <div class="form-group mb-4 pt-1">
+                            <label class="mb-3 d-block font-14 black bold">Nature of Business</label>
+
+                            <div class="d-flex d-sm-inline-flex align-items-center mr-sm-5 mb-3">
+                                <!-- Custom Radio -->
+                                <div class="custom-radio mr-3">
+                                    <input type="radio" id="ComNature_Manufacture" value="Manufacture" name="ComNature">
+                                    <label for="ComNature_Manufacture"></label>
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Custom Radio -->
+
+                                <label for="ComNature_Manufacture">Manufacture</label>
+                            </div>
+
+                            <div class="d-flex d-sm-inline-flex align-items-center mr-sm-5 mb-3">
+                                <!-- Custom Radio -->
+                                <div class="custom-radio mr-3">
+                                    <input type="radio" id="ComNature_Traders" value="Traders" name="ComNature">
+                                    <!-- <div class="invalid-feedback">
+                                                    Oops! Not a valid information
+                                                </div> -->
+                                    <label for="ComNature"></label>
+                                </div>
+                                <!-- End Custom Radio -->
+
+                                <label for="ComNature_Traders">Traders</label>
+                            </div>
+
+                            <div class="d-flex d-sm-inline-flex align-items-center">
+                                <!-- Custom Radio -->
+                                <div class="custom-radio mr-3">
+                                    <input type="radio" id="ComNature_Job_Work" value="Job Work" name="ComNature">
+                                    <!-- <div class="invalid-feedback">
+                                                    Oops! Not a valid information
+                                                </div> -->
+                                    <label for="ComNature_Job_Work"></label>
+                                </div>
+                                <!-- End Custom Radio -->
+
+                                <label for="ComNature_Job_Work">Job Work</label>
+                            </div>
+                            <div class="d-flex d-sm-inline-flex align-items-center">
+                                <!-- Custom Radio -->
+                                <div class="custom-radio mr-3">
+                                    <input type="radio" id="ComNature_Other" value="Other" name="ComNature">
+                                    <!-- <div class="invalid-feedback">
+                                                    Oops! Not a valid information
+                                                </div> -->
+                                    <label for="ComNature_Other"></label>
+                                </div>
+                                <!-- End Custom Radio -->
+
+                                <label for="ComNature_Other">Other</label>
+                            </div>
+
+                        </div>
+                        <!-- End Form Group -->
+
+                        <!-- </form> -->
+                        <!-- End Form -->
+                    </div>
+                    <!-- End Base Control -->
+
+                    <!-- Base Contact Information-->
+                    <div class="form-element input-sizing">
+                        <h4 class="font-20 mb-4">Contact Information</h4>
+
+                        <!-- Form -->
+                        <!-- <form action="#" method="POST"> -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAuthorName" class="mb-2 black bold">Name</label>
+                            <input type="text" class="theme-input-style" id="CAuthorName" name="CAuthorName"
+                                placeholder="Type your Contact Name here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAFathername" name="CAFathername" class="mb-2 black bold">Father / Husband
+                                Name</label>
+                            <input type="text" class="theme-input-style" id="CAFathername" name="CAFathername"
+                                placeholder="Type your Father / Husband Name here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAGender" class="mb-2 black bold">Male / Female</label>
+                            <input type="text" class="theme-input-style" id="CAGender" name="CAGender"
+                                placeholder="Type Male / Female here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAAddress" class="mb-2 black bold">Address</label>
+                            <input type="text" class="theme-input-style" id="CAAddress" name="CAAddress"
+                                placeholder="Type Address here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAstate" class="mb-2 black bold">State</label>
+                            <input type="text" class="theme-input-style" id="CAstate" name="CAstate"
+                                placeholder="Type State here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CApin" class="mb-2 black bold">PIN Code</label>
+                            <input type="text" class="theme-input-style" id="CApin" name="CApin"
+                                placeholder="Type PIN Code here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAEmail" class="mb-2 black bold">Email Address</label>
+                            <input type="email" class="theme-input-style" id="CAEmail" name="CAEmail"
+                                placeholder="Type your email here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAStdCode" class="mb-2 black bold">STD Code</label>
+                            <input type="tel" class="theme-input-style" id="CAStdCode" name="CAStdCode"
+                                placeholder="0143">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAPhoneno" class="mb-2 black bold">Telephone</label>
+                            <input type="tel" class="theme-input-style" id="CAPhoneno" name="CAPhoneno"
+                                placeholder="6548 6598">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAMobile" class="mb-2 black bold">Mobile</label>
+                            <input type="tel" class="theme-input-style" id="CAMobile" name="CAMobile"
+                                placeholder="99 6548 6598">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAPan" class="mb-2 black bold">PAN</label>
+                            <input type="text" class="theme-input-style" id="CAPan" name="CAPan"
+                                placeholder="Type your PAN No. here">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CAPFno" class="mb-2 bold">PF No</label>
+                            <input type="text" class="theme-input-style" id="CAPFno" name="CAPFno"
+                                placeholder="Type your PF No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- </form> -->
+                        <!-- End Form -->
+                    </div>
+                    <!-- End Input Sizing -->
+                </div>
+                <div class="col-lg-6">
+                    <!-- Licenes Info -->
+                    <div class="form-element base-control mb-30">
+                        <h4 class="font-20 mb-4">Licenes Info</h4>
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComPFno" class="mb-2 bold">Company PF No</label>
+                            <input type="text" class="theme-input-style" id="ComPFno" name="ComPFno"
+                                placeholder="Type your PF No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+                        <div class="form-group mb-4">
+                            <label for="ComPFdate" class="mb-2 font-14 blackbold">Starting Date</label>
+                            <!-- Date Picker -->
+                            <div class="dashboard-date style--two">
+                                <span class="input-group-addon">
+                                    <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                </span>
+                                <input type="text" id="ComPFdate" name="ComPFdate" placeholder="Your Company PF Date" />
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Date Picker -->
+                        </div>
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComESIno" class="mb-2 bold">EIS Code</label>
+                            <input type="text" class="theme-input-style" id="ComESIno" name="ComESIno"
+                                placeholder="Type your EIS Code">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+
+                        <!-- End Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComESIdate" class="mb-2 font-14 blackbold">Starting Date</label>
+                            <!-- Date Picker -->
+                            <div class="dashboard-date style--two">
+                                <span class="input-group-addon">
+                                    <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                </span>
+                                <input type="text" id="ComESIdate" name="ComESIdate" placeholder="Your EIS Date" />
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Date Picker -->
+                        </div>
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComFactoryNo" class="mb-2 bold">Factory Act No.</label>
+                            <input type="text" class="theme-input-style" id="ComFactoryNo" name="ComFactoryNo"
+                                placeholder="Type your Factory Act No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComCSTno" class="mb-2 bold">CST No</label>
+                            <input type="text" class="theme-input-style" id="ComCSTno" name="ComCSTno"
+                                placeholder="Type your CST No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComSSLno" class="mb-2 bold">SSL No</label>
+                            <input type="text" class="theme-input-style" id="ComSSLno" name="ComSSLno"
+                                placeholder="Type your SSL No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComPanno" class="mb-2 bold">PAN No</label>
+                            <input type="text" class="theme-input-style" id="ComPanno" name="ComPanno"
+                                placeholder="Type your PAN No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComTanno" class="mb-2 bold">TAN No</label>
+                            <input type="text" class="theme-input-style" id="ComTanno" name="ComTanno"
+                                placeholder="Type your TAN No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComTINno" class="mb-2 bold">TIN No</label>
+                            <input type="text" class="theme-input-style" id="ComTINno" name="ComTINno"
+                                placeholder="Type your TIN No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ComLicenseno" class="mb-2 bold">Licenes No</label>
+                            <input type="text" class="theme-input-style" id="ComLicenseno" name="ComLicenseno"
+                                placeholder="Type your Licenes No.">
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                    </div>
+                    <!-- End Input States -->
+
+                    <!-- Input States -->
+                    <div class="form-element base-control">
+                        <h4 class="font-20 mb-4">Banking Details</h4>
+
+                        <!-- Form -->
+                        <!-- <form action="#" method="POST"> -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CBankname" class="mb-2 black bold">Bank Name</label>
+                            <input type="text" class="theme-input-style" id="CBankname" name="CBankname"
+                                placeholder="Type your Bank Name here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="CBankAccountName" class="mb-2 black bold">Account Name</label>
+                            <input type="text" class="theme-input-style" id="CBankAccountName" name="CBankAccountName"
+                                placeholder="Type your Main Bank Account Name here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="cBankAcNo" class="mb-2 black bold">Account No.</label>
+                            <input type="text" class="theme-input-style" id="cBankAcNo" name="cBankAcNo"
+                                placeholder="Type your Account No. here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="cBranchCode" class="mb-2 black bold">Branch Code</label>
+                            <input type="text" class="theme-input-style" id="cBranchCode" name="cBranchCode"
+                                placeholder="Type your Branch Code here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="cBranchName" class="mb-2 black bold">Branch Name</label>
+                            <input type="text" class="theme-input-style" id="cBranchName" name="cBranchName"
+                                placeholder="Type your Branch Name here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="cIFSCode" class="mb-2 black bold">IFC Code</label>
+                            <input type="text" class="theme-input-style" id="cIFSCode" name="cIFSCode"
+                                placeholder="Type your IFC Code here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="cAddress" class="mb-2 black bold d-block">Branch Addess</label>
+                            <textarea id="cAddress" name="cAddress" class="theme-input-style"
+                                placeholder="Type your Branch Addess Here" required></textarea>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Button Group -->
+                        <div class="button-group pt-1">
+                            <button type="submit" class="btn long">Submit</button>
+                            <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                        </div>
+                        <!-- End Button Group -->
+                        <!-- </form> -->
+                        <!-- End Form -->
+                    </div>
+                    <!-- End Input States -->
+                </div>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+<!-- End Main Content -->
+<% include ../../partials/footer%>
+<% include ../../partials/page-footers/company/main-profile%>

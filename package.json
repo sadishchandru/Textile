@@ -1,0 +1,32 @@
+{
+  "name": "event-management",
+  "version": "1.0.0",
+  "description": "A boilerplate from html template",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Israt",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^0.21.1",
+    "bcrypt-nodejs": "0.0.3",
+    "body-parse": "^0.1.0",
+    "cookie-parser": "^1.4.5",
+    "core-js": "^2.6.9",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "ejs": "^2.6.1",
+    "express": "^4.16.4",
+    "express-routes-mapper": "^1.1.0",
+    "faker": "^5.4.0",
+    "helmet": "^4.4.1",
+    "jsonwebtoken": "^8.5.1",
+    "mysql2": "^2.2.5",
+    "nodemon": "^2.0.7",
+    "sequelize": "^6.4.0",
+    "sequelize-datatables": "git+https://github.com/sippailab/auromic-sequelize-datatable-node.git",
+    "tedious": "^11.0.4"
+  }
+}

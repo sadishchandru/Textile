@@ -1,0 +1,276 @@
+   <!-- ======= BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+   <script src="/public/assets/plugins/jquery-ui/jquery-ui.min.js"></script>
+   <script src="/public/assets/plugins/moment/moment.min.js"></script>
+   <script src="/public/assets/plugins/datepicker/datepicker.min.js"></script>
+   <script src="/public/assets/plugins/timepicker/jquery.timepicker.min.js"></script>
+   <script src="/public/assets/plugins/daterangepicker/daterangepicker.js"></script>
+   
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker.en.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-ar.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-fr.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-he.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-zh-TW.js"></script>
+   
+   <script src="/public/assets/plugins/datepicker/custom-form-datepicker.js"></script>
+
+
+   <script src="/public/assets/plugins/datepicker/custom-form-datepicker.js"></script>
+   <!-- ======= End BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+
+      <!-- /*---------------------------------------------
+Template name :  Dashmin
+Version       :  1.0
+Author        :  ThemeLooks
+Author url    :  http://themelooks.com
+
+
+** Form Datepicker
+
+----------------------------------------------*/ -->
+
+<script>
+
+$(function() {
+	'use strict';
+	
+	$(document).ready(function() {
+		/* --- Form - Datepicker -- */
+		//Default Date
+		$('#default-date').datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+      });
+		$('#DateOfBirth').datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+      });
+		$('#JoiningDate').datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+      });
+		$('#ResigningDate').datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+      });
+      
+
+		//DirectJobReceivedWithoutGivingDate
+		$('#DirectJobReceivedWithoutGivingDate').datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+		});
+		//Formate Date
+		$('#formate-date').datepicker({
+			language: 'en',
+			dateFormat: 'dd, MM, yyyy',
+		});
+		//Formate Date
+		$('#DCDate').datepicker({
+			language: 'en',
+			dateFormat: 'dd, MM, yyyy',
+		});
+
+		//Week View Date
+		$('#datepicker55').datepicker({
+			language: 'en',
+			onSelect: function (dateText, inst) {
+				var d = new Date(dateText);
+				$('#datepicker55').val(`Week ${$.datepicker.iso8601Week(d)}, ${$.datepicker.formatDate('yy', d)}`);
+			}
+		});
+
+		//Month View Date
+		$('#month-view-date').datepicker({
+			language: 'en',
+			minView: 'months',
+			view: 'months',	    
+			dateFormat: 'MM yyyy'
+		});
+
+		//Fixed Date
+		$("#fixed-date").datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+			minDate: new Date('2020-5-5'),
+			maxDate: new Date('2020-7-5'),
+		});
+
+		//Translate Date
+		$("#translate-date").datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy'
+		});
+		$( "#locale" ).on( "change", function() {
+
+			$( "#translate-date" ).datepicker( {
+				language: $( this ).val()
+			});
+
+		});
+
+		//Short String Date
+		$("#short-string-date").datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+			monthNames: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", 
+						 "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+			onSelect: function (dateText, inst) {
+				navigatedate(dateText, inst);
+			}
+		});
+
+		// Change First Weekday
+		$("#change-first-weekday").datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+			firstDay: 1
+		});
+
+		// Disable Date & Week
+		var disabledDays = [0, 6];
+		$('#disable-date-week').datepicker({
+			language: 'en',
+			dateFormat: 'dd MM yyyy',
+			position: 'top left',
+			onRenderCell: function (date, cellType) {
+				if (cellType == 'day') {
+					var day = date.getDay(),
+						isDisabled = disabledDays.indexOf(day) != -1;
+
+					return {
+						disabled: isDisabled
+					}
+				}
+			}
+		});
+
+		// Inline Date Picker
+		$('#inline-date').datepicker({
+			language: 'en',
+		});
+
+		if($('#time-picker, #format-time-picker, #interval-time-picker, #min-max-time-picker').length) {
+			// Default Time Picker
+			$('#time-picker').timepicker({ timeFormat: 'H:i:s A' });
+
+			// Format Time Picker
+			$('#format-time-picker').timepicker({ timeFormat: 'h:i:s A' });
+
+			// Interval Time Picker
+			$('#interval-time-picker').timepicker({ 
+				timeFormat: 'H:i:s A',
+				interval: 60,
+			});
+
+			// Max Min Time Picker
+			$('#min-max-time-picker').timepicker({
+				timeFormat: 'H:i:s A',
+				minTime: '10',
+				maxTime: '6:00pm',
+			});
+		}
+
+		//Date Range Picker
+		if($('input[name="daterange"]').length) {
+			$('input[name="daterange"]').daterangepicker({
+				opens: 'left'
+			}, function(start, end, label) {
+				console.log("A new date selection was made: " + start.format('YYYY-MM-DD') + ' to ' + end.format('YYYY-MM-DD'));
+			});
+
+			//Date Time Range Picker
+			$('input[name="datetimes"]').daterangepicker({
+				timePicker: true,
+				startDate: moment().startOf('hour'),
+				endDate: moment().startOf('hour').add(32, 'hour'),
+				locale: {
+				format: 'M/DD hh:mm A'
+				}
+			});
+		}
+	});
+});
+
+
+	// Example starter JavaScript for disabling form submissions if there are invalid fields
+	(function () {
+	   'use strict'
+	   window.addEventListener('load', function () {
+		   // Datatables Start
+		   let DirectJobReceivedWithoutGivingDTcolumns = [
+		   {"data": "DirectJobReceivedWithoutGivingDate"},
+		   {"data": "EmployeeCode"},
+		   {"data": "EmployeeName"},
+		   {"data": "ProductName"},
+		   {"data": "Quantity"},
+		   {"data": "Weight"},
+		   {"data": "Wages"},
+		   {"data": "ProductModel"},
+		   {"data": "ProductCode"},
+		   {"data": "ProductSize"},
+		   {"data": "ProductColor"},
+		   {"data": "IncentiveApplicable"},
+		   {"data": "BeforeDays"},
+		   {"data": "AfterDays"},
+		   {"data": "Conveyance"},
+		   {"data": "Deduction"},
+		   {"data": "Incentive"},
+		   {"data": "Total"},
+		   {"data": "NetAmount"},
+		//    {"data": "MainCompanyName"},
+		//    {"data": "MainCompanyDirectorName"},
+		//    {"data": "ClientCompanyName"},
+		//    {"data": "ClientCompanyDirectorName"},
+		//    {"data": "SubClientCompanyName"},
+		//    {"data": "SubClientCompanyDirectorName"},
+		   ];
+		   datatablesFunction("#dt-direct-job-received-without-giving", '#dt-direct-job-received-without-giving-search-input',
+		   'direct-job-received-without-givingdatatables',
+		   DirectJobReceivedWithoutGivingDTcolumns, 'direct-job-received-without-giving');
+		   // Datatables End
+
+		  // Fetch all the forms we want to apply custom Bootstrap validation styles to
+		  var forms = document.querySelectorAll('.needs-validation')
+	
+		  // Loop over them and prevent submission
+		  Array.prototype.slice.call(forms)
+			 .forEach(function (form) {
+				form.addEventListener('submit', function (event) {
+				   if (!form.checkValidity()) {
+					  event.preventDefault()
+					  event.stopPropagation()
+				   } else {
+					  event.preventDefault()
+					  let data = $(this).serialize();
+					  let isUpdate = $('#ID').val() ? $('#ID').val() : false;
+					  // axios.post(API_URL+'clientbankinfo', data)
+	
+					  axios({
+						method: isUpdate ? 'PUT' : 'POST',
+								url: API_URL + (isUpdate ? 'direct-job-received-without-giving/' + isUpdate : 'direct-job-received-without-giving'),
+						 headers: { 
+							'Content-Type': API_CONTENT_TYPE, 
+							'Authorization': 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+						 },
+						 data : data
+					  })
+					  .then(function (response) {
+					  console.log(JSON.stringify(response.data));
+					  Swal.fire({ title: (isUpdate ? "Updated!" : "Saved!"), text: "Direct Job Received Without Giving has been " + (isUpdate ? "Updated!" : "Saved!"), type: "success", confirmButtonClass: "btn long", buttonsStyling: !1 })
+					  .then(function (t) {
+                              location.reload();
+                           });
+					  })
+					  .catch(function (error) {
+					  console.log(error);
+					  Swal.fire({ title: "Error!", text: "Internal server error!", type: "error", confirmButtonClass: "btn long", buttonsStyling: !1 });
+					  });
+				   }
+	
+				   form.classList.add('was-validated')
+				}, false)
+			 })
+	
+	   });
+	})()
+	</script>

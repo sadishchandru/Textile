@@ -1,0 +1,280 @@
+<% include ../../partials/header %>
+  <% include ../../partials/page-headers/company-profile%>
+    <% include ../../partials/sidebar%>
+      <!-- Main Content -->
+      <div class="main-content d-flex justify-content-center align-items-center">
+        <div class="container-fluid">
+          <!-- Main Content -->
+          <div class="row">
+            <div class="col-12">
+              <!-- Card -->
+              <div class="card bg-transparent">
+                <!-- Contact Header -->
+                <div class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                  <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                    <!-- Add New Contact Btn -->
+                    <div class="add-new-contact mr-20">
+                      <h4 label class="font-20">Direct Job Giving</h4>
+                    </div>
+                    <!-- End Add New Contact Btn -->
+                    <!-- Search Form -->
+                    <div class="search-form flex-grow">
+                      <div class="theme-input-group style--two">
+                        <input id="dt-direct-job-giving-search-input" type="text" class="theme-input-style"
+                          placeholder="Search Here">
+                        <button type="button"><img src="/public/assets/img/svg/search-icon.svg" alt=""
+                            class="svg"></button>
+                      </div>
+                      <!-- End Search Form -->
+                    </div>
+                  </div>
+                  
+                </div>
+                <div class="row">
+                  <div class="col col-lg-12">
+                    <!-- Base Control -->
+                    <div class="form-element base-control mb-30">
+                      <!-- FINISHED PRODUCTS -->
+                      <div class="table-responsive">
+                        <!-- Invoice List Table -->
+                        <table id="dt-direct-job-giving"
+                          class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                          <thead>
+                            <tr>
+                              <th>Date</th>
+                              <th>Employee Code</th>
+                              <th>Employee Name</th>
+                              <th>Main Company Name</th>
+                              <th>Main Company Director Name</th>
+                              <th>Client Company Name</th>
+                              <th>Client Company Director Name</th>
+                              <th>Sub Client Company Name</th>
+                              <th>Sub Client Company Director Name</th>
+                              <th>Model Name</th>
+                              <th>Model Code</th>
+                              <th>Product Name</th>
+                              <th>Product Size</th>
+                              <th>Product Color</th>
+                              <th>Quantity</th>
+                              <th>Weight(KG)</th>
+                              <th>Actions</th>
+                            </tr>
+                          </thead>
+                        </table>
+                        <!-- End Invoice List Table -->
+                        <!-- End Form Group -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-lg-6">
+                    <!-- Base Control -->
+                    <div class="form-element base-control mb-30">
+                      <!-- <h4 class="font-20 mb-4">Direct Job Giving</h4> -->
+                      <h4 label class="font-20 mb-4">Direct Job Giving</h4>
+                      <form class="needs-validation" novalidate>
+                        <input class="d-none" type="text" id="ID" name="ID">
+                        <div class="form-group mb-4">
+                          <label for="DirectJobGivingDate" class="mb-2 black bold"> Direct Job Giving Date </label>
+                          <div class="dashboard-date style--two">
+                            <span class="input-group-addon">
+                              <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                            </span>
+                            <input type="text" name="DirectJobGivingDate" id="DirectJobGivingDate" autocomplete="off"
+                              placeholder="Type Direct Job Giving Date here" required />
+                            <div class="invalid-feedback">
+                              Oops! Not a valid information
+                            </div>
+                          </div>
+                        </div>
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="EmployeeCode" class="mb-2 black bold"> Employee Code </label>
+                        <!-- <input type="text" class="theme-input-style" id="employeecode" placeholder="Search Employee code here"> -->
+                        <div class="typeahead__container">
+                          <div class="typeahead__field">
+                            <div class="typeahead__query">
+                              <input type="text" autocomplete="off" class="theme-input-style" id="EmployeeCode"
+                                name="EmployeeCode" placeholder="Search Employee code here">
+                            </div>
+                          </div>
+                        </div>
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="EmployeeName" class="mb-2 black bold"> Employee Name </label>
+                        <input type="text" class="theme-input-style" id="EmployeeName" name="EmployeeName" readonly
+                          placeholder="Show Employee Name  here">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="MainCompanyName" class="mb-2 black bold"> Main Company Name </label>
+                        <input type="text" class="theme-input-style" id="MainCompanyName" name="MainCompanyName"
+                          readonly placeholder="Show Company Name here">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="MainCompanyDirectorName" class="mb-2 black bold"> Main Company Director Name
+                        </label>
+                        <input type="text" class="theme-input-style" id="MainCompanyDirectorName"
+                          name="MainCompanyDirectorName" readonly placeholder="Show Director name ">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="ClientCompanyName" class="mb-2 black bold"> Client Company Name </label>
+                        <input type="text" class="theme-input-style" id="ClientCompanyName" name="ClientCompanyName"
+                          readonly placeholder="Show Client Company Name here">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="ClientCompanyDirectorName" class="mb-2 black bold"> Client Company Director Name
+                        </label>
+                        <input type="text" class="theme-input-style" id="ClientCompanyDirectorName"
+                          name="ClientCompanyDirectorName" readonly placeholder="Show Contractor name ">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="SubClientCompanyName" class="mb-2 black bold"> Sub Client Company Name </label>
+                        <input type="text" class="theme-input-style" id="SubClientCompanyName"
+                          name="SubClientCompanyName" readonly placeholder="Show sub client Company name here">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="SubClientCompanyDirectorName" class="mb-2 black bold"> Sub Client Company Director
+                          Name </label>
+                        <input type="text" class="theme-input-style" id="SubClientCompanyDirectorName"
+                          name="SubClientCompanyDirectorName" readonly placeholder="Show Sub Contractor name ">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                    </div>
+                    <!-- End Input Sizing -->
+                  </div>
+                  <div class="col-lg-6">
+                    <!-- Order Details-->
+                    <div class="form-element base-control mb-30">
+                      <h4 class="font-20 mb-4">Given Details </h4>
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="ModelName" class="mb-2 black bold">Model Name</label>
+                        <!-- <input type="text" class="theme-input-style" id="modelname"
+                          placeholder="Search Model Name her "> -->
+                          <div class="typeahead__container">
+                            <div class="typeahead__field">
+                              <div class="typeahead__query">
+                                <input type="text" autocomplete="off" class="theme-input-style" id="ModelName"
+                                  name="ModelName" placeholder="Search Model Name here">
+                              </div>
+                            </div>
+                          </div>
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for=ModelCode class="mb-2 black bold">Model Code</label>
+                        <input type="text" class="theme-input-style" id="ModelCode" name="ModelCode" readonly placeholder="Show Model Code">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="ProductName" class="mb-2 black black bold">Product Name</label>
+                        <input type="text" class="theme-input-style" id="ProductName" name="ProductName" readonly
+                          placeholder="Show your Product Name">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="ProductSize" class="mb-2 black black bold">Product Size</label>
+                        <input type="text" class="theme-input-style" id="ProductSize" name="ProductSize" readonly
+                          placeholder="Show your Product Size">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="ProductColor" class="mb-2 black black bold">Product Color </label>
+                        <input type="text" class="theme-input-style" id="ProductColor" name="ProductColor" readonly
+                          placeholder="Show your Product Color">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="Quantity" class="mb-2 black black bold">Quantity</label>
+                        <input type="text" class="theme-input-style" id="Quantity" name="Quantity" readonly
+                          placeholder="Show Quantity No of piece">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+                      <!-- Form Group -->
+                      <div class="form-group mb-4">
+                        <label for="Weight " class="mb-2 black black bold"> Weight(KG) </label>
+                        <input type="text" class="theme-input-style" id="Weight" name="Weight"  placeholder="Show Weight(KG) here">
+                        <div class="invalid-feedback">
+                          Oops! Not a valid information
+                        </div>
+                      </div>
+                      <!-- End Form Group -->
+
+                      <!-- Button Group -->
+                      <div class="button-group pt-1">
+                        <button type="submit" class="btn long">Submit</button>
+                        <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                      </div>
+                      <!-- End Button Group -->
+                      </form>
+                      <!-- End Form -->
+                    </div>
+                    <!-- End Input States -->
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- End Main Content -->
+            <% include ../../partials/footer%>
+              <% include ../../partials/page-footers/job-allocation/direct-job-giving%>

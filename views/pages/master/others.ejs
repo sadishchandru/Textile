@@ -1,0 +1,281 @@
+<% include ../../partials/header %>
+    <% include ../../partials/page-headers/company-profile%>
+        <% include ../../partials/sidebar%>
+            <!-- Main Content -->
+            <div class="main-content d-flex justify-content-center align-items-center">
+                <div class="container-fluid">
+                    <!-- Main Content -->
+                    <div class="row">
+                        <div class="col-12">
+                            <!-- Card -->
+                            <div class="card bg-transparent">
+                                <!-- Contact Header -->
+                                <div
+                                    class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                                    <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                                        <!-- Add New Contact Btn -->
+                                        <div class="add-new-contact mr-20">
+                                            <h4 label class="font-20">Orders Master</h4>
+                                        </div>
+                                        <!-- End Add New Contact Btn -->
+
+                                        <!-- Search Form -->
+                                        <form action="#" class="search-form flex-grow">
+                                            <div class="theme-input-group style--two">
+                                                <input type="text" class="theme-input-style" placeholder="Search Here">
+
+                                                <button type="submit"><img src="/public/assets/img/svg/search-icon.svg"
+                                                        alt="" class="svg"></button>
+                                            </div>
+                                        </form>
+                                        <!-- End Search Form -->
+                                    </div>
+                                    <div
+                                        class="contact-header-right d-flex align-items-center justify-content-end mt-3 mt-sm-0">
+                                    </div>
+                                    <!-- Delete Mail -->
+                                    <div class="delete_mail">
+                                        <a href="#"><img src="/public/assets/img/svg/delete.svg" alt="" class="svg"></a>
+                                    </div>
+                                    <!-- End Delete Mail -->
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col col-lg-12">
+                                    <!-- Base Control -->
+                                    <div class="form-element base-control mb-30">
+                                        <!-- FINISHED PRODUCTS -->
+                                        <div class="table-responsive">
+                                            <!-- Invoice List Table -->
+                                            <table id="dt-daily-given-report"
+                                                class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                                                <thead>
+                                                    <tr>
+                                                        <th>OrderNo <img
+                                                                src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                                class="svg"></th>
+                                                        <th>OrderDate <img
+                                                                src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                                class="svg"></th>
+                                                        <th>CustomerName <img
+                                                                src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                                class="svg"></th>
+                                                        <th>ProductName <img
+                                                                src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                                class="svg"></th>
+                                                        <th>ProductModel <img
+                                                                src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                                class="svg"></th>
+                                                        <th>ProductCode <img
+                                                                src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                                class="svg"></th>
+                                                    </tr>
+                                                </thead>
+                                                <tdody>
+                                                    <tr>
+                                                        <td>23123</td>
+                                                        <td>01-12-2012</td>
+                                                        <td>CROCHET STOCK</td>
+                                                        <td>CROCHETED DRESS</td>
+                                                        <td>PANSY DRESS</td>
+                                                        <td>C MIX</td>
+                                                        <td></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>23124</td>
+                                                        <td>01-12-2013</td>
+                                                        <td>CROCHET STOCK</td>
+                                                        <td>CROCHETED DRESS</td>
+                                                        <td>PANSY DRESS</td>
+                                                        <td>C MIX</td>
+                                                        <td></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>23125</td>
+                                                        <td>01-12-2013</td>
+                                                        <td>CROCHET STOCK</td>
+                                                        <td>CROCHETED DRESS</td>
+                                                        <td>PANSY DRESS</td>
+                                                        <td>C MIX</td>
+                                                        <td></td>
+                                                    </tr>
+                                                </tdody>
+                                            </table>
+                                            <!-- End Invoice List Table -->
+                                            <!-- End Form Group -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col col-lg-6">
+                                    <!-- Base Control -->
+                                    <div class="form-element base-control mb-30">
+                                        <!-- Form -->
+                                        <form action="#" method="POST">
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="orderno" class="mb-2 black bold">Order No</label>
+                                                <input type="text" class="theme-input-style" id="orderno"
+                                                    placeholder="Type your Other No here">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="orderdate" class="mb-2 black bold"> Order Date </label>
+                                                <input type="text" class="theme-input-style" id="orderdate"
+                                                    placeholder="Type your order date here">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="customercode" class="mb-2 black bold"> Customer Code
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="stockty"
+                                                    placeholder="Type the customer code here">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="customername" class="mb-2 black bold"> Customer Name
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="customername"
+                                                    placeholder="Type customer name here">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="productname" class="mb-2 black bold"> Product Name
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="productname"
+                                                    placeholder="Type  product Name here ">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="modelname" class="mb-2 black bold"> Model Name </label>
+                                                <input type="text" class="theme-input-style" id=" modelname"
+                                                    placeholder="Type model name here">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="modelcode" class="mb-2 black bold"> Model Code </label>
+                                                <input type="text" class="theme-input-style" id="modelcode"
+                                                    placeholder=" Type model code type">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="productsixe" class="mb-2 black bold"> Product Size
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="productsize"
+                                                    placeholder="Type  Product size here ">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="producttype" class="mb-2 black bold"> Product Type
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="producttype"
+                                                    placeholder="Type  product type here  ">
+                                            </div>
+                                            <!-- End Form Group -->
+                                    </div>
+                                    <!-- End Input Sizing -->
+                                </div>
+                                <div class="col col-lg-6">
+                                    <!-- FINISHED PRODUCTS -->
+                                    <div class="form-element base-control mb-30">
+                                        <!-- Form -->
+                                        <form action="#" method="POST">
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="materialweight" class="mb-2 black bold">Material Weight
+                                                    /
+                                                    Item</label>
+                                                <input type="text" class="theme-input-style" id="materialweight"
+                                                    placeholder="type the material weight / item">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="productcolor" class="mb-2 black bold"> Product Color
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="productcolor"
+                                                    placeholder="Type Product color.">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="rawmaterialname" class="mb-2 black bold"> Raw Material
+                                                    Name
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="rawmaterialname"
+                                                    placeholder="Type your raw material name">
+                                            </div>
+                                            <!-- End Form Group -->
+
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="quantity" class="mb-2 black bold"> Quantity </label>
+                                                <input type="text" class="theme-input-style" id="quantity"
+                                                    placeholder="Type your Quantity">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="deliverydate" class="mb-2 black bold"> Delivery Date
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="deliverydate"
+                                                    placeholder="Type your Delivery date ">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="status" class="mb-2 black bold"> Status </label>
+                                                <input type="text" class="theme-input-style" id="status"
+                                                    placeholder="Type status ">
+                                            </div>
+                                            <!-- End Form Group -->
+                                            <!-- Form -->
+                                            <form action="#" method="POST">
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="totalrawmaterial" class="mb-2 black bold"> Total Raw
+                                                        Material </label>
+                                                    <input type="text" class="theme-input-style" id="totalrawmaterial"
+                                                        placeholder="type total raw material">
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="wagesforemployee" class="mb-2 black bold"> Wages For
+                                                        Employee </label>
+                                                    <input type="text" class="theme-input-style" id="wagesforemployee"
+                                                        placeholder="Type your wagesv for employeee">
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                                <!-- Button Group -->
+                                                <div class="button-group pt-1">
+                                                    <button type="reset" class="btn long">Submit</button>
+                                                    <button type="reset"
+                                                        class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                                </div>
+                                                <!-- End Button Group -->
+                                            </div>
+                                        </div>
+                                        <!-- End Form -->
+                                    </div>
+                                    <!-- End Input States -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <!-- End Main Content -->
+            <% include ../../partials/footer%>
+                <% include ../../partials/page-footers/employee-details%>
+                    <% include ../../partials/reports/footer%>

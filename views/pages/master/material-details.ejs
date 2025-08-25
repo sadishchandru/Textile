@@ -1,0 +1,262 @@
+<% include ../../partials/header %>
+<% include ../../partials/page-headers/company-profile%>
+<% include ../../partials/sidebar%>
+         <!-- Main Content -->
+         <div class="main-content d-flex justify-content-center align-items-center">
+             
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <!-- Base Control -->
+                        <div class="form-element base-control mb-30">
+                            <!-- <h4 class="font-20 mb-4">EMPLOYEE DETAILS</h4> -->
+                            <h4 label class="font-20 mb-4">Raw Material</h4>
+                            <!-- Form -->
+                            <form action="#" method="POST">
+                                <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="rawmaterialtype" class="mb-2 black bold">RAW Material Type</label>
+                                <input type="text" class="theme-input-style" id="rawmaterialtype" placeholder="Type your RAW Material Type here">
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="rawmaterial" class="mb-2 black bold">RAW Material</label>
+                                <input type="text" class="theme-input-style" id="rawmaterial" placeholder="Type your RAW Material here">
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="stockty" class="mb-2 black bold">Stock Qty(Kg)</label>
+                                <input type="text" class="theme-input-style" id="stockty" placeholder="Type your Stock Qty(Kg) here">
+                            </div>
+                            <!-- End Form Group -->
+                                <!-- Button Group -->
+                                <div class="button-group pt-1">
+                                    <button type="reset" class="btn long">Submit</button>
+                                    <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                </div>
+                                <!-- End Button Group -->
+                            </form>
+                            <!-- End Form -->
+                        </div>
+                        <!-- End Base Control -->
+
+                        <!-- Base Contact Information-->
+                        <div class="form-element input-sizing mb-30">
+                            <h4 class="font-20 mb-4">Product Master / Size Master / Colour Master </h4>
+
+                            <!-- Form -->
+                            <form action="#" method="POST">
+                                <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="productname" class="mb-2 black bold"> Product Name </label>
+                                <input type="text" class="theme-input-style" id="productname" placeholder="Type your  Product Name  here">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="sizename" class="mb-2 black bold">Size Name</label>
+                                <input type="text" class="theme-input-style" id="sizename" placeholder="Type your Size name here">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="colourname" class="mb-2 black bold"> Colour Name </label>
+                                <input type="text" class="theme-input-style" id="colourname" placeholder="Type  Colour Name ">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Button Group -->
+                              <div class="button-group pt-1">
+                                <button type="reset" class="btn long">Submit</button>
+                                <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                            </div>
+                            </form>
+                            <!-- End Button Group -->
+                        </div>
+
+                            <!-- Base Contact Information-->
+                        <div class="form-element input-sizing mb-30">
+                            <h4 class="font-20 mb-4">Item Master </h4>
+
+                            <!-- Form -->
+                            <form action="#" method="POST">
+                                <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="date" class="mb-2 black bold"> Date </label>
+                                <input type="text" class="theme-input-style" id="date" placeholder="dd/mm/yyyy">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="rawmaterialtype" class="mb-2 black bold"> Raw Material Type </label>
+                                <input type="text" class="theme-input-style" id="rawmaterialtype" placeholder=" raw material type">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="productname" class="mb-2 black bold">  Product Name </label>
+                                <input type="text" class="theme-input-style" id="productname" placeholder="Type  Product Name  ">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="modelcode" mclass="mb-2 black bold">   Model Code  </label>
+                                <input type="text" class="theme-input-style" id="modelcode" placeholder="Type  Model Code  ">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="modelname" class="mb-2 black bold">   Model Name  </label>
+                                <input type="text" class="theme-input-style" id="modelname" placeholder="Type   Model Name   ">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="productsize" class="mb-2 black bold"> Prduct Size </label>
+                                <input type="text" class="theme-input-style" id="productsize" placeholder="Type  Product Size  ">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for=" rawmaterialstock " class="mb-2 black bold">  Raw Material Stock </label>
+                                <input type="text" class="theme-input-style" id="rawmaterialstock" placeholder="Type Raw Material Stock  ">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="requiredraw" class="mb-2 black bold">  Required Raw  </label>
+                                <input type="text" class="theme-input-style" id="requiredraw" placeholder="Type   Required Raw   ">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="wagesforone" class="mb-2 black bold">   Wages for one  </label>
+                                <input type="text" class="theme-input-style" id="wagesforone" placeholder="Type  Wages for one ">
+                              </div>
+                              <!-- End Form Group -->
+
+                              <!-- Button Group -->
+                              <div class="button-group pt-1">
+                                <button type="reset" class="btn long">Submit</button>
+                                <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                            </div>
+                            </form>
+                            <!-- End Button Group -->
+                             
+                        </div>
+                        <!-- End Input Sizing -->
+                    </div>
+                    <div class="col-lg-6">
+                        <!-- FINISHED PRODUCTS -->
+                        <div class="form-element base-control mb-30">
+                            <h4 class="font-20 mb-4">Finished Products</h4>
+
+                            <!-- Form -->
+                            <form action="#" method="POST">
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="date" class="mb-2 bold">Date</label>
+                                    <input type="text" class="theme-input-style" id="date" placeholder="dd/mm/yyyy">
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="productname" class="mb-2 bold">Product name</label>
+                                    <input type="text" class="theme-input-style" id="productname" placeholder="Type Product Name.">
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="modelcode" class="mb-2 bold">Model Code</label>
+                                    <input type="text" class="theme-input-style" id="modelcode" placeholder="Type your model Code">
+                                </div>
+                                <!-- End Form Group -->
+                                
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="modelname" class="mb-2 bold"> Model Name </label>
+                                    <input type="text" class="theme-input-style" id="modelname" placeholder="Type your model name">
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="productsize" class="mb-2 bold"> Prduct Size </label>
+                                    <input type="text" class="theme-input-style" id="productsize" placeholder="Type your  Prduct Size ">
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="wagesforone" class="mb-2 bold"> Wages for one </label>
+                                    <input type="text" class="theme-input-style" id="wagesforone" placeholder="Type Wages for one ">
+                                </div>
+                                <!-- End Form Group -->  
+                                <!-- Button Group -->
+                              <div class="button-group pt-1">
+                                <button type="reset" class="btn long">Submit</button>
+                                <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                            </div>   
+                        </div>
+                        <!-- End Input States -->
+
+                        <!-- Input States -->
+                        <div class="form-element base-control">
+                            <h4 class="font-20 mb-4">Incentive Products</h4>
+
+                            <!-- Form -->
+                            <form action="#" method="POST">
+                                <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="date" class="mb-2 black bold">Date</label>
+                                <input type="text" class="theme-input-style" id="date" placeholder="dd/mm/yyyy">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="productname" class="mb-2 black bold">Product Name</label>
+                                <input type="text" class="theme-input-style" id="productname" placeholder="Type your Product Name">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="modelcode" class="mb-2 black bold">Model Code</label>
+                                <input type="text" class="theme-input-style" id="modelcode" placeholder="Type your Model Code">
+                              </div>
+                              <!-- End Form Group -->
+                              <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="modelname" class="mb-2 black bold">Model Name</label>
+                                <input type="text" class="theme-input-style" id="modelname" placeholder="Type your Model Name">
+                              </div>
+                              <!-- End Form Group -->
+                               <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="productsize" class="mb-2 black bold">Product Size</label>
+                                <input type="text" class="theme-input-style" id="productsize" placeholder="Type your Prduct Size here">
+                              </div>
+                              <!-- End Form Group -->
+                               <!-- Form Group -->
+                             <div class="form-group mb-4">
+                                <label for="Durationperiod" class="mb-2 black bold"> Duration Period </label>
+                                <input type="text" class="theme-input-style" id="Durationperiod" placeholder="Type your  Duration Period  here">
+                              </div>
+                              <!-- End Form Group -->
+                              
+                                <!-- Button Group -->
+                                <div class="button-group pt-1">
+                                    <button type="reset" class="btn long">Submit</button>
+                                    <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                </div>
+                                <!-- End Button Group -->
+                            </form>
+                            <!-- End Form -->
+                        </div>
+                        <!-- End Input States -->
+                    </div>
+                </div>
+            </div>            
+                    
+         </div>
+         <!-- End Main Content -->
+<% include ../../partials/footer%>
+<% include ../../partials/page-footers/employee-details%>

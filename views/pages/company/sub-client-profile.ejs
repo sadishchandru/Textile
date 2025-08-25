@@ -1,0 +1,485 @@
+<% include ../../partials/header %>
+    <% include ../../partials/page-headers/company-profile%>
+        <% include ../../partials/sidebar%>
+            <!-- Main Content -->
+            <div class="main-content d-flex justify-content-center align-items-center">
+                <div class="container-fluid">
+                    <!-- Main Content -->
+                    <div class="row">
+                        <div class="col-12">
+                            <!-- Card -->
+                            <div class="card bg-transparent">
+                                <!-- Contact Header -->
+                                <div
+                                    class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                                    <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                                        <!-- Add New Contact Btn -->
+                                        <div class="add-new-contact mr-20">
+                                            <h4 label class="font-20">SUB - CLIENT COMPANY INFORMATION</h4>
+                                        </div>
+                                        <!-- End Add New Contact Btn -->
+
+                                        <!-- Search Form -->
+                                        <div class="search-form flex-grow">
+                                            <div class="theme-input-group style--two">
+                                                <input id="dt-sub-client-company-profile-search-input" type="text"
+                                                    class="theme-input-style" placeholder="Search Here">
+                                                <button type="button"><img src="/public/assets/img/svg/search-icon.svg"
+                                                        alt="" class="svg"></button>
+                                            </div>
+                                            <!-- End Search Form -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col col-lg-12">
+                            <!-- Base Control -->
+                            <div class="form-element base-control mb-30">
+                                <!-- FINISHED PRODUCTS -->
+                                <div class="table-responsive">
+                                    <!-- Invoice List Table -->
+                                    <table id="dt-sub-client-company-profile"
+                                        class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>Main Company Name</th>
+                                                <th>Client Company Name</th>
+                                                <th>Sub Company Code</th>
+                                                <th>Sub Client Company Name</th>
+                                                <th>Phone</th>
+                                                <th>Email</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                    </table>
+                                    <!-- End Invoice List Table -->
+                                    <!-- End Form Group -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Base Control -->
+                    <form class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <!-- Base Control -->
+                                <input class="d-none" type="text" id="ID" name="ID">
+                                <div class="form-element base-control mb-30">
+                                    <h4 class="font-20 mb-4">Sub Client Info </h4>
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="MainCompanyName" class="mb-2 black bold">Main Company Name</label>
+                                        <!-- <input type="text" class="theme-input-style" id="MainCompanyName" name="MainCompanyName"
+                                placeholder="Search Main Company Name here"> -->
+                                        <div class="typeahead__container">
+                                            <div class="typeahead__field">
+                                                <div class="typeahead__query">
+                                                    <input type="text" autocomplete="off" class="theme-input-style"
+                                                        id="MainCompanyName" name="MainCompanyName"
+                                                        placeholder="Search Main Company Name here">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="MainCompanyDirectorName" class="mb-2 black bold">Director
+                                            Name</label>
+                                        <input type="text" class="theme-input-style" id="MainCompanyDirectorName"
+                                            name="MainCompanyDirectorName" placeholder="Type your Director Name here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="ClientCompanyName" class="mb-2 black bold">Client Company
+                                            Name</label>
+                                        <!-- <input type="text" class="theme-input-style" id="ClientCompanyName" name="ClientCompanyName"
+                                placeholder="Type your Client Company Name here"> -->
+                                        <div class="typeahead__container">
+                                            <div class="typeahead__field">
+                                                <div class="typeahead__query">
+                                                    <input type="text" autocomplete="off" class="theme-input-style"
+                                                        id="ClientCompanyName" name="ClientCompanyName"
+                                                        placeholder="Search Client Company Name here">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="ClientContractorName" class="mb-2 black bold">Contractor
+                                            Name</label>
+                                        <input type="text" class="theme-input-style" id="ClientContractorName"
+                                            name="ClientContractorName" placeholder="Type your Contractor Name here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyCode" class="mb-2 black bold">Sub Client Company
+                                            Code</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyCode"
+                                            name="SubClientCompanyCode"
+                                            placeholder="Type your Sub Client Company Code here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyName" class="mb-2 black bold">Sub Client Company
+                                            Name</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyName"
+                                            name="SubClientCompanyName"
+                                            placeholder="Type your Sub Client Company Name here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyAddress"
+                                            class="mb-2 black bold d-block">Addess</label>
+                                        <textarea id="SubClientCompanyAddress" name="SubClientCompanyAddress"
+                                            class="theme-input-style"
+                                            placeholder="Type your Company Addess Here"></textarea>
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyTelephone" class="mb-2 black bold">Telephone</label>
+                                        <input type="tel" class="theme-input-style" id="SubClientCompanyTelephone"
+                                            name="SubClientCompanyTelephone" placeholder="09 6548 6598">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label class="mb-2 font-14 bold">Starting Date</label>
+                                        <!-- Date Picker -->
+                                        <div class="dashboard-date style--two">
+                                            <span class="input-group-addon">
+                                                <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                            </span>
+                                            <input type="text" name="SubClientCompanyStartingDate" id="default-date"
+                                                placeholder="Select Date" />
+                                            <div class="invalid-feedback">
+                                                Oops! Not a valid information
+                                            </div>
+                                        </div>
+                                        <!-- End Date Picker -->
+                                    </div>
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyEmail" class="mb-2 black bold">Email Address</label>
+                                        <input type="email" class="theme-input-style" id="SubClientCompanyEmail"
+                                            name="SubClientCompanyEmail" placeholder="Type your email here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyWebsite" class="mb-2 black bold">Website</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyWebsite"
+                                            name="SubClientCompanyWebsite" placeholder="Enter your Website">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4 pt-1">
+                                        <label class="mb-3 d-block font-14 bold">Nature of Business</label>
+
+                                        <div class="d-flex d-sm-inline-flex align-items-center mr-sm-5 mb-3">
+                                            <!-- Custom Radio -->
+                                            <div class="custom-radio mr-3">
+                                                <input type="radio" id="SubClientCompanyBusinessType_Manufacture"
+                                                    value="Manufacture" name="SubClientCompanyBusinessType">
+                                                <label for="SubClientCompanyBusinessType_Manufacture"></label>
+                                                <div class="invalid-feedback">
+                                                    Oops! Not a valid information
+                                                </div>
+                                            </div>
+                                            <!-- End Custom Radio -->
+
+                                            <label for="SubClientCompanyBusinessType_Manufacture">Manufacture</label>
+                                        </div>
+
+                                        <div class="d-flex d-sm-inline-flex align-items-center mr-sm-5 mb-3">
+                                            <!-- Custom Radio -->
+                                            <div class="custom-radio mr-3">
+                                                <input type="radio" id="SubClientCompanyBusinessType_Traders"
+                                                    value="Traders" name="SubClientCompanyBusinessType">
+                                                <!-- <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div> -->
+                                                <label for="SubClientCompanyBusinessType"></label>
+                                            </div>
+                                            <!-- End Custom Radio -->
+
+                                            <label for="SubClientCompanyBusinessType_Traders">Traders</label>
+                                        </div>
+
+                                        <div class="d-flex d-sm-inline-flex align-items-center">
+                                            <!-- Custom Radio -->
+                                            <div class="custom-radio mr-3">
+                                                <input type="radio" id="SubClientCompanyBusinessType_Job_Work"
+                                                    value="Job Work" name="SubClientCompanyBusinessType">
+                                                <!-- <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div> -->
+                                                <label for="SubClientCompanyBusinessType_Job_Work"></label>
+                                            </div>
+                                            <!-- End Custom Radio -->
+
+                                            <label for="SubClientCompanyBusinessType_Job_Work">Job Work</label>
+                                        </div>
+                                        <div class="d-flex d-sm-inline-flex align-items-center">
+                                            <!-- Custom Radio -->
+                                            <div class="custom-radio mr-3">
+                                                <input type="radio" id="SubClientCompanyBusinessType_Other"
+                                                    value="Other" name="SubClientCompanyBusinessType">
+                                                <!-- <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div> -->
+                                                <label for="SubClientCompanyBusinessType_Other"></label>
+                                            </div>
+                                            <!-- End Custom Radio -->
+
+                                            <label for="SubClientCompanyBusinessType_Other">Other</label>
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="form-element base-control mb-30">
+                                    <h4 class="font-20 mb-4">Contact Information</h4>
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyContactName" class="mb-2 black bold">Name</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyContactName"
+                                            name="SubClientCompanyContactName"
+                                            placeholder="Type your Contact Name here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyContactForH" class="mb-2 black bold">Father /
+                                            Husband
+                                            Name</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyContactForH"
+                                            name="SubClientCompanyContactForH"
+                                            placeholder="Type your Father / Husband Name here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyContactMorF" class="mb-2 black bold">Male /
+                                            Female</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyContactMorF"
+                                            name="SubClientCompanyContactMorF" placeholder="Type Gender here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyContactAddress"
+                                            class="mb-2 black bold d-block">Addess</label>
+                                        <textarea id="SubClientCompanyContactAddress" class="theme-input-style"
+                                            name="SubClientCompanyContactAddress"
+                                            placeholder="Type your Contact Addess Here"></textarea>
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyContacteMail" class="mb-2 black bold">Email
+                                            Address</label>
+                                        <input type="email" class="theme-input-style" id="SubClientCompanyContacteMail"
+                                            name="SubClientCompanyContacteMail" placeholder="Type your email here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyContactTelephone"
+                                            class="mb-2 black bold">Telephone</label>
+                                        <input type="tel" class="theme-input-style"
+                                            id="SubClientCompanyContactTelephone"
+                                            name="SubClientCompanyContactTelephone" placeholder="09 6548 6598">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyContactPAN" class="mb-2 black bold">PAN</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyContactPAN"
+                                            name="SubClientCompanyContactPAN" placeholder="Type your PAN No. here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                </div>
+                                <!-- End Input Sizing -->
+                            </div>
+
+                            <div class="col-lg-4">
+                                <!-- Licenes Info -->
+                                <div class="form-element base-control mb-30">
+                                    <h4 class="font-20 mb-4">Licenes Info</h4>
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyPFNo" class="mb-2 bold">PF No</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyPFNo"
+                                            name="SubClientCompanyPFNo" placeholder="Type your PF No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyEISCode" class="mb-2 bold">EIS Code</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyEISCode"
+                                            name="SubClientCompanyEISCode" placeholder="Type your EIS Code">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyFactoryActNo" class="mb-2 bold">Factory Act
+                                            No.</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyFactoryActNo"
+                                            name="SubClientCompanyFactoryActNo" placeholder="Type your Factory Act No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyTINNo" class="mb-2 bold">TIN No</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyTINNo"
+                                            name="SubClientCompanyTINNo" placeholder="Type your TIN No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyCSTNo" class="mb-2 bold">CST No</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyCSTNo"
+                                            name="SubClientCompanyCSTNo" placeholder="Type your CST No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyGSTNo" class="mb-2 bold">GST No</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyGSTNo"
+                                            name="SubClientCompanyGSTNo" placeholder="Type your GST No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyPANNo" class="mb-2 bold">PAN No</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyPANNo"
+                                            name="SubClientCompanyPANNo" placeholder="Type your PAN No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyTANNo" class="mb-2 bold">TAN No</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyTANNo"
+                                            name="SubClientCompanyTANNo" placeholder="Type your TAN No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="SubClientCompanyLicenesNo" class="mb-2 bold">Licenes No</label>
+                                        <input type="text" class="theme-input-style" id="SubClientCompanyLicenesNo"
+                                            name="SubClientCompanyLicenesNo" placeholder="Type your Licenes No.">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Button Group -->
+                                    <div class="button-group pt-1">
+                                        <button type="submit" class="btn long">Submit</button>
+                                        <button type="reset"
+                                            class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                    </div>
+                                    <!-- End Button Group -->
+                                </div>
+                                <!-- End Input States -->
+
+                            </div>
+                            <!-- End Input States -->
+                        </div>
+                    </form>
+                    <!-- End Form -->
+                </div>
+
+            </div>
+
+
+            <!-- End Main Content -->
+            <% include ../../partials/footer%>
+                <% include ../../partials/page-footers/company/sub-client-profile%>

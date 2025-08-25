@@ -1,0 +1,305 @@
+<!-- ======= BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+<script src="/public/assets/plugins/jquery-ui/jquery-ui.min.js"></script>
+<script src="/public/assets/plugins/moment/moment.min.js"></script>
+<script src="/public/assets/plugins/datepicker/datepicker.min.js"></script>
+<script src="/public/assets/plugins/timepicker/jquery.timepicker.min.js"></script>
+<script src="/public/assets/plugins/daterangepicker/daterangepicker.js"></script>
+
+<script src="/public/assets/plugins/datepicker/i18n/datepicker.en.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-ar.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-fr.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-he.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-zh-TW.js"></script>
+<!-- ======= End BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+
+<script>
+	/*---------------------------------------------
+ Template name :  Dashmin
+ Version       :  1.0
+ Author        :  ThemeLooks
+ Author url    :  http://themelooks.com
+ 
+ 
+ ** Form Datepicker
+ 
+ ----------------------------------------------*/
+
+	$(function () {
+		'use strict';
+
+		$(document).ready(function () {
+			/* --- Form - Datepicker -- */
+			//Default Date
+
+			$('#dt-product-model-from-date').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+			$('#dt-product-model-to-date').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+
+			$('#default-date').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+
+			//Week View Date
+			$('#datepicker55').datepicker({
+				language: 'en',
+				onSelect: function (dateText, inst) {
+					var d = new Date(dateText);
+					$('#datepicker55').val(
+						`Week ${$.datepicker.iso8601Week(d)}, ${$.datepicker.formatDate('yy', d)}`);
+				}
+			});
+
+			//Month View Date
+			$('#month-view-date').datepicker({
+				language: 'en',
+				minView: 'months',
+				view: 'months',
+				dateFormat: 'MM yyyy'
+			});
+
+			//Fixed Date
+			$("#fixed-date").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				minDate: new Date('2020-5-5'),
+				maxDate: new Date('2020-7-5'),
+			});
+
+			//Translate Date
+			$("#translate-date").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy'
+			});
+			$("#locale").on("change", function () {
+
+				$("#translate-date").datepicker({
+					language: $(this).val()
+				});
+
+			});
+
+			//Short String Date
+			$("#short-string-date").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				monthNames: ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+					"Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
+				],
+				onSelect: function (dateText, inst) {
+					navigatedate(dateText, inst);
+				}
+			});
+
+			// Change First Weekday
+			$("#change-first-weekday").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				firstDay: 1
+			});
+
+			// Disable Date & Week
+			var disabledDays = [0, 6];
+			$('#disable-date-week').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				position: 'top left',
+				onRenderCell: function (date, cellType) {
+					if (cellType == 'day') {
+						var day = date.getDay(),
+							isDisabled = disabledDays.indexOf(day) != -1;
+
+						return {
+							disabled: isDisabled
+						}
+					}
+				}
+			});
+
+			// Inline Date Picker
+			$('#inline-date').datepicker({
+				language: 'en',
+			});
+
+			if ($('#time-picker, #format-time-picker, #interval-time-picker, #min-max-time-picker').length) {
+				// Default Time Picker
+				$('#time-picker').timepicker({
+					timeFormat: 'H:i:s A'
+				});
+
+				// Format Time Picker
+				$('#format-time-picker').timepicker({
+					timeFormat: 'h:i:s A'
+				});
+
+				// Interval Time Picker
+				$('#interval-time-picker').timepicker({
+					timeFormat: 'H:i:s A',
+					interval: 60,
+				});
+
+				// Max Min Time Picker
+				$('#min-max-time-picker').timepicker({
+					timeFormat: 'H:i:s A',
+					minTime: '10',
+					maxTime: '6:00pm',
+				});
+			}
+
+			//Date Range Picker
+			if ($('input[name="daterange"]').length) {
+				$('input[name="daterange"]').daterangepicker({
+					opens: 'left'
+				}, function (start, end, label) {
+					console.log("A new date selection was made: " + start.format('YYYY-MM-DD') + ' to ' +
+						end.format('YYYY-MM-DD'));
+				});
+
+				//Date Time Range Picker
+				$('input[name="datetimes"]').daterangepicker({
+					timePicker: true,
+					startDate: moment().startOf('hour'),
+					endDate: moment().startOf('hour').add(32, 'hour'),
+					locale: {
+						format: 'M/DD hh:mm A'
+					}
+				});
+			}
+
+
+		});
+
+	});
+	// Example starter JavaScript for disabling form submissions if there are invalid fields
+	(function () {
+		'use strict'
+		window.addEventListener('load', function () {
+			// Datatables Start
+			let OrderMasterDTcolumns = [
+
+				{ "data": "Status" },
+				{ "data": "OrderNo" },
+				{ "data": "OrderDate" },
+				{ "data": "CustomerCode" },
+				{ "data": "CustomerName" },
+				{ "data": "ProductName" },
+				{ "data": "ModelName" },
+				{ "data": "ModelCode" },
+				{ "data": "ProductSize" },
+				{ "data": "RawMaterialName" },
+				{ "data": "ProductType" },
+				{ "data": "ProductColor" },
+				{ "data": "MaterialWeight" },
+				{ "data": "Quantity" },
+				{ "data": "DeliveryDate" },
+				{ "data": "TotalRawMaterial" },
+				{ "data": "WagesForEmployee" },
+
+			];
+			var datables_id = "#dt-order-master";
+			var datatables_search = '#dt-order-master-search-input';
+			var sourceURL = 'order-masterdatatables';
+			var columns = OrderMasterDTcolumns;
+			// var deleteURL = 'product-model';
+
+			var table = $(datables_id).DataTable({
+				"responsive": true,
+				"processing": true,
+				"serverSide": true,
+				"pagingType": "full_numbers",
+
+				// "rowGroup": {
+				// 	dataSrc: 'OrderNo',
+				// },
+
+				"dom": 'Bfrtip',
+				"buttons": [
+					'pageLength',
+					{
+						extend: 'print',
+						exportOptions: {
+							columns: ':visible'
+						},
+						customize: function (win) {
+							win.document.title = 'Orders Report';
+							$(win.document.body).find('h1').text(win.document.title);
+
+							// reference - https://datatables.net/extensions/buttons/examples/print/customisation.html
+						}
+					},
+					'colvis'
+				],
+				columnDefs: [{
+					targets: -1,
+					visible: true
+				}],
+
+				"ajax": {
+					dataType: 'json',
+					contentType: 'application/json; charset=utf-8',
+					type: 'GET',
+					url: API_URL + sourceURL,
+					headers: {
+						"Authorization": 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+					}
+				},
+				"columns": columns,
+				"footerCallback": function (row, data, start, end, display) {
+					var api = this.api(), data;
+
+					var intVal = function (i) {
+						return typeof i === 'string' ?
+							i.replace(/[\$,]/g, '') * 1 :
+							typeof i === 'number' ?
+								i : 0;
+					};
+
+					var WagesForEmployee = api
+						.column(16)
+						.data()
+						.reduce(function (a, b) {
+							return intVal(a) + intVal(b);
+						}, 0);
+					var TotalRawMaterial = api
+						.column(15)
+						.data()
+						.reduce(function (a, b) {
+							return intVal(a) + intVal(b);
+						}, 0);
+					var Quantity = api
+						.column(13)
+						.data()
+						.reduce(function (a, b) {
+							return intVal(a) + intVal(b);
+						}, 0);
+					var MaterialWeight = api
+						.column(12)
+						.data()
+						.reduce(function (a, b) {
+							return intVal(a) + intVal(b);
+						}, 0);
+					$(api.column(0).footer()).html('Total');
+					$(api.column(16).footer()).html(WagesForEmployee);
+					$(api.column(15).footer()).html(TotalRawMaterial);
+					$(api.column(13).footer()).html(Quantity);
+					$(api.column(12).footer()).html(MaterialWeight);
+				},
+			});
+
+			$(datables_id + '_filter').hide();
+
+			$(datables_id + '-search-input').on('keyup click', function () {
+				$(datables_id).DataTable().search(
+					$(datatables_search).val()
+				).draw();
+			});
+		});
+	})()
+
+
+</script>

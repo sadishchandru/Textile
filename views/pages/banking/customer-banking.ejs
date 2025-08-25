@@ -1,0 +1,99 @@
+<% include ../../partials/header %>
+<% include ../../partials/page-headers/customer-banking%>
+<% include ../../partials/sidebar%>
+         <!-- Main Content -->
+         <div class="main-content d-flex justify-content-center align-items-center">
+             
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-6">
+                       
+                        <!-- Input States -->
+                        <div class="form-element base-control mb-30">
+                            <h4 class="font-20 mb-4">Customer Banking information</h4>
+                            <!-- Form -->
+                            <form class="needs-validation" novalidate>
+                              <!-- Form Group -->
+                           <div class="form-group mb-4">
+                              <label for="MainCompany" class="mb-2 black bold">Main Company Name</label>
+                              <input type="text" class="theme-input-style" id="MainCompany" name="MainCompany" placeholder="Type your Bank Name here" required>
+                              <div class="invalid-feedback">
+                                  Oops! Not a valid information
+                              </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                           <div class="form-group mb-4">
+                              <label for="BankName" class="mb-2 black bold">Bank Name</label>
+                              <input type="text" class="theme-input-style" id="BankName" name="BankName" placeholder="Type your Bank Name here" required>
+                              <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                           <div class="form-group mb-4">
+                              <label for="BankAcNo" class="mb-2 black bold">Account No.</label>
+                              <input type="text" class="theme-input-style" id="BankAcNo" name="BankAcNo" placeholder="Type your Account No. here" required>
+                              <div class="invalid-feedback">
+                                  Oops! Not a valid information
+                              </div>
+                            </div>
+                            <!-- End Form Group -->
+                             <!-- Form Group -->
+                             <div class="form-group mb-4">
+                              <label for="BranchCode" class="mb-2 black bold">Branch Code</label>
+                              <input type="text" class="theme-input-style" id="BranchCode" name="BranchCode" placeholder="Type your Branch Code here" required>
+                              <div class="invalid-feedback">
+                                  Oops! Not a valid information
+                              </div>                                
+                            </div>
+                            <!-- End Form Group -->    
+
+                             <!-- Form Group -->
+                             <div class="form-group mb-4">
+                              <label for="BranchName" class="mb-2 black bold">Branch Name</label>
+                              <input type="text" class="theme-input-style" id="BranchName" name="BranchName" placeholder="Type your Branch Name here" required>
+                              <div class="invalid-feedback">
+                                  Oops! Not a valid information
+                              </div>                                
+                            </div>
+                            <!-- End Form Group -->                                                        
+                            <!-- Form Group -->
+                           <div class="form-group mb-4">
+                              <label for="IFSCode" class="mb-2 black bold">IFC Code</label>
+                              <input type="text" class="theme-input-style" id="IFSCode" name="IFSCode" placeholder="Type your IFC Code here" required>
+                              <div class="invalid-feedback">
+                                  Oops! Not a valid information
+                              </div>
+                            </div>
+                            <!-- End Form Group -->
+
+                            <!-- Form Group -->
+                          <div class="form-group mb-4">
+                              <label for="Address" class="mb-2 black bold d-block">Branch Addess</label>
+                              <textarea id="Address" name="Address" class="theme-input-style" placeholder="Type your Branch Addess Here" required></textarea>
+                              <div class="invalid-feedback">
+                                  Oops! Not a valid information
+                              </div>
+                          </div>
+                          <!-- End Form Group -->
+                          <!-- Button Group -->
+                          <div class="button-group pt-1">
+                              <button type="submit" class="btn long">Submit</button>
+                              <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                          </div>
+                          <!-- End Button Group -->
+                          </form>
+                          <!-- End Form -->
+
+                        </div>
+                        <!-- End Input States -->
+                    </div>
+                </div>
+            </div>            
+                    
+         </div>
+         <!-- End Main Content -->
+<% include ../../partials/footer%>
+<% include ../../partials/page-footers/banking/customer-banking%>

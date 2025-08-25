@@ -1,0 +1,377 @@
+<!-- ======= BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+<script src="/public/assets/plugins/jquery-ui/jquery-ui.min.js"></script>
+<script src="/public/assets/plugins/moment/moment.min.js"></script>
+<script src="/public/assets/plugins/datepicker/datepicker.min.js"></script>
+<script src="/public/assets/plugins/timepicker/jquery.timepicker.min.js"></script>
+<script src="/public/assets/plugins/daterangepicker/daterangepicker.js"></script>
+
+<script src="/public/assets/plugins/datepicker/i18n/datepicker.en.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-ar.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-fr.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-he.js"></script>
+<script src="/public/assets/plugins/datepicker/i18n/datepicker-zh-TW.js"></script>
+
+<script src="/public/assets/plugins/datepicker/custom-form-datepicker.js"></script>
+
+
+<script src="/public/assets/plugins/datepicker/custom-form-datepicker.js"></script>
+<!-- ======= End BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+
+<!-- /*---------------------------------------------
+Template name :  Dashmin
+Version       :  1.0
+Author        :  ThemeLooks
+Author url    :  http://themelooks.com
+
+
+** Form Datepicker
+
+----------------------------------------------*/ -->
+
+<script>
+
+	$(function () {
+		'use strict';
+
+		$(document).ready(function () {
+			/* --- Form - Datepicker -- */
+			//Default Date
+			$('#default-date').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+			$('#DateOfBirth').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+			$('#JoiningDate').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+			$('#ResigningDate').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+
+
+			//job-received Date
+			$('#JobReceivedDate').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+			});
+			//Formate Date
+			$('#formate-date').datepicker({
+				language: 'en',
+				dateFormat: 'dd, MM, yyyy',
+			});
+			//Formate Date
+			$('#DCDate').datepicker({
+				language: 'en',
+				dateFormat: 'dd, MM, yyyy',
+			});
+
+			//Week View Date
+			$('#datepicker55').datepicker({
+				language: 'en',
+				onSelect: function (dateText, inst) {
+					var d = new Date(dateText);
+					$('#datepicker55').val(`Week ${$.datepicker.iso8601Week(d)}, ${$.datepicker.formatDate('yy', d)}`);
+				}
+			});
+
+			//Month View Date
+			$('#month-view-date').datepicker({
+				language: 'en',
+				minView: 'months',
+				view: 'months',
+				dateFormat: 'MM yyyy'
+			});
+
+			//Fixed Date
+			$("#fixed-date").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				minDate: new Date('2020-5-5'),
+				maxDate: new Date('2020-7-5'),
+			});
+
+			//Translate Date
+			$("#translate-date").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy'
+			});
+			$("#locale").on("change", function () {
+
+				$("#translate-date").datepicker({
+					language: $(this).val()
+				});
+
+			});
+
+			//Short String Date
+			$("#short-string-date").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				monthNames: ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+					"Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+				onSelect: function (dateText, inst) {
+					navigatedate(dateText, inst);
+				}
+			});
+
+			// Change First Weekday
+			$("#change-first-weekday").datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				firstDay: 1
+			});
+
+			// Disable Date & Week
+			var disabledDays = [0, 6];
+			$('#disable-date-week').datepicker({
+				language: 'en',
+				dateFormat: 'dd MM yyyy',
+				position: 'top left',
+				onRenderCell: function (date, cellType) {
+					if (cellType == 'day') {
+						var day = date.getDay(),
+							isDisabled = disabledDays.indexOf(day) != -1;
+
+						return {
+							disabled: isDisabled
+						}
+					}
+				}
+			});
+
+			// Inline Date Picker
+			$('#inline-date').datepicker({
+				language: 'en',
+			});
+
+			if ($('#time-picker, #format-time-picker, #interval-time-picker, #min-max-time-picker').length) {
+				// Default Time Picker
+				$('#time-picker').timepicker({ timeFormat: 'H:i:s A' });
+
+				// Format Time Picker
+				$('#format-time-picker').timepicker({ timeFormat: 'h:i:s A' });
+
+				// Interval Time Picker
+				$('#interval-time-picker').timepicker({
+					timeFormat: 'H:i:s A',
+					interval: 60,
+				});
+
+				// Max Min Time Picker
+				$('#min-max-time-picker').timepicker({
+					timeFormat: 'H:i:s A',
+					minTime: '10',
+					maxTime: '6:00pm',
+				});
+			}
+
+			//Date Range Picker
+			if ($('input[name="daterange"]').length) {
+				$('input[name="daterange"]').daterangepicker({
+					opens: 'left'
+				}, function (start, end, label) {
+					console.log("A new date selection was made: " + start.format('YYYY-MM-DD') + ' to ' + end.format('YYYY-MM-DD'));
+				});
+
+				//Date Time Range Picker
+				$('input[name="datetimes"]').daterangepicker({
+					timePicker: true,
+					startDate: moment().startOf('hour'),
+					endDate: moment().startOf('hour').add(32, 'hour'),
+					locale: {
+						format: 'M/DD hh:mm A'
+					}
+				});
+			}
+			// calculate balance weight
+			$("#CurrentWeight").on("input", function () {
+				var CurrentWeight = parseInt($(this).val());
+				var Weight = parseInt($("#Weight").val());
+				var total = Weight - CurrentWeight ? Weight - CurrentWeight : 0;
+				$("#BalanceWeight").val(total);
+			});
+
+			$("#ReceivedQTY").on("input", function () {
+				var ReceivedQTY = parseInt($(this).val());
+				var Wages = parseInt($("#Wages").val());
+				var rqtotal = ReceivedQTY * Wages ? ReceivedQTY * Wages : Wages;
+				$("#Total").val(rqtotal);
+				$("#Total-disp").text(rqtotal);
+				$("#NetAmount-disp").text(rqtotal);
+			});
+			$("#Deduction").on("input", function () {
+				var Deduction = parseInt($(this).val());
+				var Total = parseInt($("#Total").val());
+				var Wages = parseInt($("#Wages").val());
+				var total = Total - Deduction ? Total - Deduction : Wages;
+				$("#Total").val(total);
+				$("#NetAmount").val(total);
+				$("#Total-disp").text(total);
+				$("#NetAmount-disp").text(total);
+			});
+			$("#Conveyance").on("input", function () {
+				var Conveyance = parseInt($(this).val());
+				var Total = parseInt($("#Total").val());
+				var ctotal = Total + Conveyance ? Total + Conveyance : Total;
+				$("#NetAmount").val(ctotal);
+				$("#NetAmount-disp").text(ctotal);
+
+			});
+
+			$("#Incentive").on("input", function () {
+				var Incentive = parseInt($(this).val());
+				var Conveyance = parseInt($(this).val());
+				var Total = parseInt($("#Total").val());
+				var NetAmount = parseInt($("#NetAmount").val());
+				var itotal = Conveyance + Incentive ? Conveyance + Incentive : Total;
+				// $("#Total-disp").text(total);
+				$("#NetAmount").val(itotal);
+				$("#NetAmount-disp").text(itotal);
+			});
+
+		});
+	});
+
+	// List Employee Code
+	let employeeCodeOnlicks = function (node, a, item, event) {
+		// console.log('employeeCodeOnlicks function triggered');
+		$("#EmployeeName").val(item.EmployeeName);
+		$("#CompanyName").val(item.CompanyName);
+		$("#RawMaterial").val(item.RawMaterial);
+		$("#Type").val(item.Type);
+		$("#ReceivedQTY").val(item.Quantity);
+		$("#Quantity").val(item.Quantity);
+		$("#PendingQTY").val(item.AvlQty);
+		$("#Weight").val(item.Weight);
+		$("#SCurrentWeight").val(item.AvlWeight);
+		$("#ModelName").val(item.ModelName);
+		$("#ProductName").val(item.ProductName);
+		$("#ProductCode").val(item.ModelCode);
+		$("#ProductSize").val(item.ProductSize);
+		$("#ProductColor").val(item.ProductColor);
+		$("#JobGivingID").val(item.ID);
+		if (item.ProductModels.length > 0) {
+			$('#ProductModelID').val(item.ProductModels[0].ID);
+			$("#Wages").val(item.ProductModels[0].WagesForOne);
+		}
+
+		// calculate balance weight
+		var CurrentWeight = parseInt(item.AvlWeight);
+		var Weight = parseInt(item.Weight);
+		var total = Weight - CurrentWeight ? Weight - CurrentWeight : 0;
+		$("#BalanceWeight").val(total);
+
+		// calculate T o t a l amount
+		var ReceivedQTY = parseInt(item.Quantity);
+		var Wages = parseInt($("#Wages").val());
+		var total = ReceivedQTY * Wages ? ReceivedQTY * Wages : Total;
+		$("#Total").val(total);
+		$("#Total-disp").text(total);
+		$("#NetAmount").val(total);
+		$("#NetAmount-disp").text(total);
+	}
+	//Employee Code Template
+	let employeeCodeTemplate = function (query, item) {
+		return `
+	<li>${item.EmployeeCode}
+		<ul>
+			<li>${item.JobGivenDate}</li>
+			<li>${item.ModelName}</li>
+			<li>${item.ModelCode}</li>
+		</ul>
+	</li>`;
+	};
+	typeaheadFunction('#EmployeeCode', employeeCodeTemplate, 'job-giving', 'EmployeeCode', [], employeeCodeOnlicks);
+	// End Employee Code
+
+
+	// Example starter JavaScript for disabling form submissions if there are invalid fields
+	(function () {
+		'use strict'
+		window.addEventListener('load', function () {
+			// Datatables Start
+			let JobReceivedDTcolumns = [
+				{ "data": "JobReceivedDate" },
+				{ "data": "EmployeeCode" },
+				{ "data": "EmployeeName" },
+				{ "data": "CompanyName" },
+				{ "data": "RawMaterial" },
+				{ "data": "Type" },
+				{ "data": "Quantity" },
+				{ "data": "Weight" },
+				{ "data": "Wages" },
+				{ "data": "CurrentWeight" },
+				{ "data": "PendingQTY" },
+				{ "data": "ReceivedQTY" },
+				{ "data": "ModelName" },
+				{ "data": "ProductName" },
+				{ "data": "ProductCode" },
+				{ "data": "ProductSize" },
+				{ "data": "ProductColor" },
+				// {"data": "IncentiveApplicable"},
+				// {"data": "BeforeDays"},
+				// {"data": "AfterDays"},
+				// {"data": "BalanceWeight"},
+				// {"data": "Conveyance"},
+				// {"data": "Deduction"},
+				// {"data": "Incentive"},
+				{ "data": "Total" },
+				{ "data": "NetAmount" },
+			];
+			datatablesFunction("#dt-job-received", '#dt-job-received-search-input', 'job-receiveddatatables', JobReceivedDTcolumns, 'job-received');
+			// Datatables End
+			// Fetch all the forms we want to apply custom Bootstrap validation styles to
+			var forms = document.querySelectorAll('.needs-validation')
+
+			// Loop over them and prevent submission
+			Array.prototype.slice.call(forms)
+				.forEach(function (form) {
+					form.addEventListener('submit', function (event) {
+						if (!form.checkValidity()) {
+							event.preventDefault()
+							event.stopPropagation()
+						} else {
+							console.log("Success");
+							event.preventDefault();
+
+							let isUpdate = $("#ID").val() ? $("#ID").val() : false;
+
+							if ($("#BalanceWeight").val()) {
+								$("#Weight").val($("#BalanceWeight").val());
+							}
+							let data = $(this).serialize();
+
+							axios({
+								method: isUpdate ? 'PUT' : 'POST',
+								url: API_URL + (isUpdate ? 'job-received/' + isUpdate : 'job-received'),
+								headers: {
+									'Content-Type': API_CONTENT_TYPE,
+									'Authorization': 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+								},
+								data: data
+							})
+								.then(function (response) {
+									console.log(JSON.stringify(response.data));
+									Swal.fire({ title: (isUpdate ? "Updated!" : "Saved!"), text: "Job Received has been " + (isUpdate ? "Updated!" : "Saved!"), type: "success", confirmButtonClass: "btn long", buttonsStyling: !1 })
+										.then(function (t) {
+											location.reload();
+										});
+								})
+								.catch(function (error) {
+									console.log(error);
+									Swal.fire({ title: "Error!", text: "Internal server error!", type: "error", confirmButtonClass: "btn long", buttonsStyling: !1 });
+								});
+						}
+
+						form.classList.add('was-validated')
+					}, false)
+				})
+
+		});
+	})()
+</script>

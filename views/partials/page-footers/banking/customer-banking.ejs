@@ -1,0 +1,62 @@
+
+   <!-- ======= BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+   <script src="/public/assets/plugins/jquery-ui/jquery-ui.min.js"></script>
+   <script src="/public/assets/plugins/moment/moment.min.js"></script>
+   <script src="/public/assets/plugins/datepicker/datepicker.min.js"></script>
+   <script src="/public/assets/plugins/timepicker/jquery.timepicker.min.js"></script>
+   <script src="/public/assets/plugins/daterangepicker/daterangepicker.js"></script>
+   
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker.en.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-ar.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-fr.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-he.js"></script>
+   <script src="/public/assets/plugins/datepicker/i18n/datepicker-zh-TW.js"></script>
+   
+   <script src="/public/assets/plugins/datepicker/custom-form-datepicker.js"></script>
+   <!-- ======= End BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+<script>
+// Example starter JavaScript for disabling form submissions if there are invalid fields
+(function () {
+   'use strict'
+   window.addEventListener('load', function () {
+      // Fetch all the forms we want to apply custom Bootstrap validation styles to
+      var forms = document.querySelectorAll('.needs-validation')
+
+      // Loop over them and prevent submission
+      Array.prototype.slice.call(forms)
+         .forEach(function (form) {
+            form.addEventListener('submit', function (event) {
+               if (!form.checkValidity()) {
+                  event.preventDefault()
+                  event.stopPropagation()
+               } else {
+                  event.preventDefault()
+                  let data = $(this).serialize();
+                  // axios.post(API_URL+'customer-banking', data)
+
+                  axios({
+                     method: 'post',
+                     url: API_URL+'customer-banking',
+                     headers: { 
+                        'Content-Type': API_CONTENT_TYPE, 
+                        'Authorization': 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+                     },
+                     data : data
+                  })
+                  .then(function (response) {
+                  console.log(JSON.stringify(response.data));
+                  Swal.fire({ title: "Saved!", text: "Customer Bank  has been saved!", type: "success", confirmButtonClass: "btn long", buttonsStyling: !1 });
+                  })
+                  .catch(function (error) {
+                  console.log(error);
+                  Swal.fire({ title: "Error!", text: "Internal server error!", type: "error", confirmButtonClass: "btn long", buttonsStyling: !1 });
+                  });
+               }
+
+               form.classList.add('was-validated')
+            }, false)
+         })
+
+   });
+})()
+</script>

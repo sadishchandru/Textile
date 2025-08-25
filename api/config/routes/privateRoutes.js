@@ -1,0 +1,168 @@
+const privateRoutes = {
+  'GET /users': 'UserController.getAll',
+
+// ClientBankInfo
+'GET /clientbankinfo' : 'ClientBankInfoController.getAll',
+'GET /clientbankinfodatatables' : 'ClientBankInfoController.datatables',
+'GET /clientbankinfo/:id' : 'ClientBankInfoController.get',
+'POST /clientbankinfo' : 'ClientBankInfoController.create',
+'PUT /clientbankinfo/:id' : 'ClientBankInfoController.update',
+'DELETE /clientbankinfo/:id' : 'ClientBankInfoController.destroy',
+
+// MainBankInfo
+'GET /mainbankinfo' : 'MainBankInfoController.getAll',
+'GET /mainbankinfodatatables' : 'MainBankInfoController.datatables',
+'GET /mainbankinfo/:id' : 'MainBankInfoController.get',
+'POST /mainbankinfo' : 'MainBankInfoController.create',
+'PUT /mainbankinfo/:id' : 'MainBankInfoController.update',
+'DELETE /mainbankinfo/:id' : 'MainBankInfoController.destroy',
+
+// SubClientBankInfo
+'GET /subclientbankinfo' : 'SubClientBankInfoController.getAll',
+'GET /subclientbankinfodatatables' : 'SubClientBankInfoController.datatables',
+'GET /subclientbankinfo/:id' : 'SubClientBankInfoController.get',
+'POST /subclientbankinfo' : 'SubClientBankInfoController.create',
+'PUT /subclientbankinfo/:id' : 'SubClientBankInfoController.update',
+'DELETE /subclientbankinfo/:id' : 'SubClientBankInfoController.destroy',
+// CustomerBanking
+'GET /customer-banking' : 'CustomerBankingController.getAll',
+'GET /customer-banking/:id' : 'CustomerBankingController.get',
+'POST /customer-banking' : 'CustomerBankingController.create',
+'PUT /customer-banking/:id' : 'CustomerBankingController.update',
+'DELETE /customer-banking/:id' : 'CustomerBankingController.destroy',
+
+// CompanyMasterInfo
+'GET /companymasterinfo' : 'CompanyMasterInfoController.getAll',
+'GET /companymasterinfodatatables' : 'CompanyMasterInfoController.datatables',
+'GET /companymasterinfo/:id' : 'CompanyMasterInfoController.get',
+'POST /companymasterinfo' : 'CompanyMasterInfoController.create',
+'PUT /companymasterinfo/:id' : 'CompanyMasterInfoController.update',
+'DELETE /companymasterinfo/:id' : 'CompanyMasterInfoController.destroy',
+// ClientCompanyMasterInfo
+'GET /clientcompanymasterinfo' : 'ClientCompanyMasterInfoController.getAll',
+'GET /clientcompanymasterinfodatatables' : 'ClientCompanyMasterInfoController.datatables',
+'GET /clientcompanymasterinfo/:id' : 'ClientCompanyMasterInfoController.get',
+'POST /clientcompanymasterinfo' : 'ClientCompanyMasterInfoController.create',
+'PUT /clientcompanymasterinfo/:id' : 'ClientCompanyMasterInfoController.update',
+'DELETE /clientcompanymasterinfo/:id' : 'ClientCompanyMasterInfoController.destroy',
+// SubClientCompanyMasterInfo
+'GET /subclientcompanymasterinfo' : 'SubClientCompanyMasterInfoController.getAll',
+'GET /subclientcompanymasterinfodatatables' : 'SubClientCompanyMasterInfoController.datatables',
+'GET /subclientcompanymasterinfo/:id' : 'SubClientCompanyMasterInfoController.get',
+'POST /subclientcompanymasterinfo' : 'SubClientCompanyMasterInfoController.create',
+'PUT /subclientcompanymasterinfo/:id' : 'SubClientCompanyMasterInfoController.update',
+'DELETE /subclientcompanymasterinfo/:id' : 'SubClientCompanyMasterInfoController.destroy',
+// CustomerMaster
+'GET /customer-details' : 'CustomerMasterController.getAll',
+'GET /customer-detailsdatatables' : 'CustomerMasterController.datatables',
+'GET /customer-details/:id' : 'CustomerMasterController.get',
+'POST /customer-details' : 'CustomerMasterController.create',
+'PUT /customer-details/:id' : 'CustomerMasterController.update',
+'DELETE /customer-details/:id' : 'CustomerMasterController.destroy',
+// EmployeeMaster
+'GET /employee-details' : 'EmployeeMasterController.getAll',
+'GET /employee-details/:id' : 'EmployeeMasterController.get',
+'POST /employee-details' : 'EmployeeMasterController.create',
+'PUT /employee-details/:id' : 'EmployeeMasterController.update',
+'DELETE /employee-details/:id' : 'EmployeeMasterController.destroy',
+// OrderMaster
+'GET /order-master' : 'OrderMasterController.getAll',
+'GET /order-masterdatatables' : 'OrderMasterController.datatables',
+'GET /order-master/:id' : 'OrderMasterController.get',
+'POST /order-master' : 'OrderMasterController.create',
+'PUT /order-master/:id' : 'OrderMasterController.update',
+'DELETE /order-master/:id' : 'OrderMasterController.destroy',
+// RawMaterialMaster
+'GET /raw-material' : 'RAWMaterialController.getAll',
+'GET /raw-materialdatatables' : 'RAWMaterialController.datatables',
+'GET /raw-material/:id' : 'RAWMaterialController.get',
+'POST /raw-material' : 'RAWMaterialController.create',
+'PUT /raw-material/:id' : 'RAWMaterialController.update',
+'DELETE /raw-material/:id' : 'RAWMaterialController.destroy',
+// ProductMaster
+'GET /product-master' : 'ProductMasterController.getAll',
+'GET /product-masterdatatables' : 'ProductMasterController.datatables',
+'GET /product-master/:id' : 'ProductMasterController.get',
+'POST /product-master' : 'ProductMasterController.create',
+'PUT /product-master/:id' : 'ProductMasterController.update',
+'DELETE /product-master/:id' : 'ProductMasterController.destroy',
+// ProductModel
+'GET /product-model' : 'ProductModelController.getAll',
+'GET /product-modeldatatables' : 'ProductModelController.datatables',
+'GET /product-model/:id' : 'ProductModelController.get',
+'POST /product-model' : 'ProductModelController.create',
+'PUT /product-model/:id' : 'ProductModelController.update',
+'DELETE /product-model/:id' : 'ProductModelController.destroy',
+// ItemMaster
+'GET /item-master' : 'ItemMasterController.getAll',
+'GET /item-master/:id' : 'ItemMasterController.get',
+'POST /item-master' : 'ItemMasterController.create',
+'PUT /item-master/:id' : 'ItemMasterController.update',
+'DELETE /item-master/:id' : 'ItemMasterController.destroy',
+// Finished Products
+'GET /finished-products' : 'FinishedProductsController.getAll',
+'GET /finished-productsdatatables' : 'FinishedProductsController.datatables',
+'GET /finished-products/:id' : 'FinishedProductsController.get',
+'POST /finished-products' : 'FinishedProductsController.create',
+'PUT /finished-products/:id' : 'FinishedProductsController.update',
+'DELETE /finished-products/:id' : 'FinishedProductsController.destroy',
+// IncentiveProduct
+'GET /incentive-products' : 'IncentiveProductsController.getAll',
+'GET /incentive-productsdatatables' : 'IncentiveProductsController.datatables',
+'GET /incentive-products/:id' : 'IncentiveProductsController.get',
+'POST /incentive-products' : 'IncentiveProductsController.create',
+'PUT /incentive-products/:id' : 'IncentiveProductsController.update',
+'DELETE /incentive-products/:id' : 'IncentiveProductsController.destroy',
+// DeliveryChellan
+'GET /delivery-chellan' : 'DeliveryChellanController.getAll',
+'GET /delivery-chellandatatables' : 'DeliveryChellanController.datatables',
+'GET /delivery-chellan/:id' : 'DeliveryChellanController.get',
+'POST /delivery-chellan' : 'DeliveryChellanController.create',
+'PUT /delivery-chellan/:id' : 'DeliveryChellanController.update',
+'DELETE /delivery-chellan/:id' : 'DeliveryChellanController.destroy',
+// Job Giving
+'GET /job-giving' : 'JobGivingController.getAll',
+'GET /job-givingdatatables' : 'JobGivingController.datatables',
+'GET /job-giving/:id' : 'JobGivingController.get',
+'POST /job-giving' : 'JobGivingController.create',
+'PUT /job-giving/:id' : 'JobGivingController.update',
+'DELETE /job-giving/:id' : 'JobGivingController.destroy',
+// JobReceived
+'GET /job-received' : 'JobReceivedController.getAll',
+'GET /job-receiveddatatables' : 'JobReceivedController.datatables',
+'GET /job-received/:id' : 'JobReceivedController.get',
+'POST /job-received' : 'JobReceivedController.create',
+'PUT /job-received/:id' : 'JobReceivedController.update',
+'DELETE /job-received/:id' : 'JobReceivedController.destroy',
+// Job Reallocation
+'GET /job-reallocation' : 'JobReallocationController.getAll',
+'GET /job-reallocationdatatables' : 'JobReallocationController.datatables',
+'GET /job-reallocation/:id' : 'JobReallocationController.get',
+'POST /job-reallocation' : 'JobReallocationController.create',
+'PUT /job-reallocation/:id' : 'JobReallocationController.update',
+'DELETE /job-reallocation/:id' : 'JobReallocationController.destroy',
+// direct-job-giving
+'GET /direct-job-giving' : 'DirectJobGivingController.getAll',
+'GET /direct-job-givingdatatables' : 'DirectJobGivingController.datatables',
+'GET /direct-job-giving/:id' : 'DirectJobGivingController.get',
+'POST /direct-job-giving' : 'DirectJobGivingController.create',
+'PUT /direct-job-giving/:id' : 'DirectJobGivingController.update',
+'DELETE /direct-job-giving/:id' : 'DirectJobGivingController.destroy',
+// Direct Job Received
+'GET /direct-job-received' : 'DirectJobReceivedController.getAll',
+'GET /direct-job-receiveddatatables' : 'DirectJobReceivedController.datatables',
+'GET /direct-job-received/:id' : 'DirectJobReceivedController.get',
+'POST /direct-job-received' : 'DirectJobReceivedController.create',
+'PUT /direct-job-received/:id' : 'DirectJobReceivedController.update',
+'DELETE /direct-job-received/:id' : 'DirectJobReceivedController.destroy',
+// direct-job-received-without-giving
+'GET /direct-job-received-without-giving' : 'DirectjobReceivedWithoutGivingController.getAll',
+'GET /direct-job-received-without-givingdatatables' : 'DirectjobReceivedWithoutGivingController.datatables',
+'GET /direct-job-received-without-giving/:id' : 'DirectjobReceivedWithoutGivingController.get',
+'POST /direct-job-received-without-giving' : 'DirectjobReceivedWithoutGivingController.create',
+'PUT /direct-job-received-without-giving/:id' : 'DirectjobReceivedWithoutGivingController.update',
+'DELETE /direct-job-received-without-giving/:id' : 'DirectjobReceivedWithoutGivingController.destroy',
+};
+
+module.exports = privateRoutes;
+

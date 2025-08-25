@@ -1,0 +1,222 @@
+<!-- End Main Content -->
+</div>
+<!-- End Main Wrapper -->
+
+<!-- Footer -->
+<footer class="footer">
+   Auromics © 2021 created by <a target="_" href="https://www.gleamingsoftware.com/">Gleaming Software </a>
+</footer>
+<!-- End Footer -->
+</div>
+<!-- End wrapper -->
+
+<!-- ======= BEGIN GLOBAL MANDATORY SCRIPTS ======= -->
+<script src="/public/assets/js/jquery.min.js"></script>
+<script src="/public/assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/public/assets/plugins/js-cookie/js.cookie.min.js"></script>
+<script src="/public/assets/plugins/perfect-scrollbar/perfect-scrollbar.min.js"></script>
+<script src="/public/assets/plugins/axios/axios.min.js"></script>
+<script src="/public/assets/plugins/sweetalert2/sweetalert2.all.min.js"></script>
+<script src="/public/assets/plugins/toastr/toastr.min.js"></script>
+<!-- <script src="/public/assets/plugins/sweetalert2/sweetalerts.js"></script> -->
+<!-- ======= BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+<script src="/public/assets/plugins/jquery-smartwizard/jquery.smartWizard.min.js"></script>
+<script src="/public/assets/plugins/jquery-smartwizard/custom-smartWizard.js"></script>
+<script src="/public/assets/plugins/jquery.steps/jquery.steps.min.js"></script>
+<script src="/public/assets/plugins/jquery.steps/custom-jquery-step.js"></script>
+<script src="/public/assets/plugins/jquery-typeahead/jquery.typeahead.min.js"></script>
+<script src="/public/assets/plugins/datatables/jquery.dataTables.min.js"></script>
+<!-- <script src="https://debug.datatables.net/debug.js"></script> -->
+
+<!-- ======= End BEGIN PAGE LEVEL PLUGINS/CUSTOM SCRIPTS ======= -->
+<script src="/public/assets/js/script.js"></script>
+<!-- ======= BEGIN GLOBAL MANDATORY SCRIPTS ======= -->
+<script src="/public/assets/plugins/datatables/dataTables.buttons.min.js"></script>
+<script src="/public/assets/plugins/datatables/buttons.print.min.js"></script>
+<script src="/public/assets/plugins/datatables/buttons.colVis.min.js"></script>
+
+<script>
+
+   /**
+    * Global variables
+    * */
+   const API_URL = '/api/private/';
+   const API_CONTENT_TYPE = 'application/x-www-form-urlencoded';
+   const ACCESS_TOKEN = 'AUTH.ACCESS_TOKEN';
+
+
+   const mapUpdateform = function (data) {
+      let keys = Object.keys(data);
+      for (let index = 0; index < keys.length; index++) {
+         const element = keys[index];
+
+         if (moment(data[element], moment.ISO_8601, true).isValid()) {
+            $('#' + element).val(moment(data[element]).format('DD MMM YYYY'));
+            continue;
+         }
+         $('#' + element).val(data[element]);
+      }
+      $("button[type=submit]").text("Update");
+   };
+
+   /**
+    * Typehead
+    * */
+   function typeaheadFunction(inputString, template, sourceURL, displayName, modelquery, onclickFunction) {
+
+      let options = {
+         input: inputString,
+         minLength: 0,
+         order: "asc",
+         offset: true,
+         dynamic: true,
+         emptyTemplate: "No result for {{query}}",
+         source: {},
+         callback: {
+            onClick: onclickFunction,
+            onSubmit: function (node, form, item, event) {
+               event.preventDefault();
+            },
+            onResult: function (node, form, item, event) {
+               // console.log('item', item);
+               if (item && $.isEmptyObject(item)) {
+                  toastr.warning("No data found!");
+               }
+            }
+         },
+         // debug: true
+      }
+
+      if (typeof template === "function") {
+         options['template'] = template
+      }
+
+      options.source[displayName] = {
+         display: displayName,
+         ajax: function (query) {
+            let apiOptions = {
+               type: "GET",
+               url: API_URL + sourceURL,
+               headers: {
+                  "Authorization": 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+               },
+               data: {},
+               callback: {
+                  done: function (data) {
+                     // console.log('ajax result', data);
+                     return data.models
+                  }
+               }
+            }
+
+            apiOptions.data[displayName] = "{{query}}";
+
+            for (let i = 0; i < modelquery.length; i++) {
+               const element = modelquery[i];
+               apiOptions.data[element] = document.getElementById(element).value;
+            }
+            return apiOptions
+         }
+      }
+
+      console.log('typehead options', options);
+
+      $.typeahead(options);
+   }
+
+   /**
+    * Data Tables 
+    */
+   function datatablesFunction(datables_id, datatables_search, sourceURL, columns, deleteURL) {
+      columns.push(
+         {
+            mRender: function (data, type, row) {
+               return `
+               <div class="icon edit">
+                     <i class="icofont-edit"></i>
+               </div>
+               <div class="icon delete">
+                     <i class="material-icons">delete</i>
+               </div>
+               `;
+            }
+         }
+      );
+      var table = $(datables_id).DataTable({
+         "processing": true,
+         "serverSide": true,
+         "pagingType": "full_numbers",
+         "ajax": {
+            dataType: 'json',
+            contentType: 'application/json; charset=utf-8',
+            type: 'GET',
+            url: API_URL + sourceURL,
+            headers: {
+               "Authorization": 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+            }
+         },
+         "columns": columns,
+      });
+
+      $(datables_id + '_filter').hide();
+      // $('#dt-company-main-profile_length').hide();
+      $(datables_id + '-search-input').on('keyup click', function () {
+         $(datables_id).DataTable().search(
+            $(datatables_search).val()
+         ).draw();
+      });
+      $(datables_id + ' tbody').on('dblclick', 'tr', function () {
+         var data = table.row(this).data();
+         // alert( 'You clicked on '+data.ID+'\'s row' );
+         mapUpdateform(data);
+      });
+      $(datables_id + ' tbody').on('click', '.edit', function () {
+         var data = table.row($(this).parents('tr')).data();
+         mapUpdateform(data);
+      });
+      $(datables_id + ' tbody').on('click', '.delete', function () {
+         var data = table.row($(this).parents('tr')).data();
+         // mapUpdateform(data);
+         Swal.fire({
+            title: "Are you sure?",
+            text: "You won't be able to revert this!",
+            type: "warning",
+            showCancelButton: !0,
+            confirmButtonColor: "#3085d6",
+            cancelButtonColor: "#d33",
+            confirmButtonText: "Yes, delete it!",
+            confirmButtonClass: "btn long",
+            cancelButtonClass: "btn long bg-danger ml-1",
+            buttonsStyling: !1,
+         }).then(function (t) {
+
+            // Call delete API
+            axios({
+               method: 'DELETE',
+               url: API_URL + deleteURL + '/' + data.ID,
+               headers: {
+                  'Content-Type': API_CONTENT_TYPE,
+                  'Authorization': 'Bearer ' + Cookies.get(ACCESS_TOKEN)
+               }
+            })
+               .then(function (response) {
+                  t.value && Swal.fire({ type: "success", title: "Deleted!", text: "Your file has been deleted.", confirmButtonClass: "btn btn-success" });
+                  table.ajax.reload();
+               })
+               .catch(function (error) {
+                  // console.log(error);
+                  Swal.fire({ title: "Error!", text: "Internal server error!", type: "error", confirmButtonClass: "btn long", buttonsStyling: !1 });
+               });
+            // End of delete API
+
+
+         });
+      });
+
+      return table;
+   }
+</script>
+
+</body>
+
+</html>

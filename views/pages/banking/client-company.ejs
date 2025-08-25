@@ -1,0 +1,191 @@
+<% include ../../partials/header %>
+<% include ../../partials/page-headers/client-company-bank%>
+<% include ../../partials/sidebar%>
+<!-- Main Content -->
+<div class="main-content d-flex justify-content-center align-items-center">
+    <div class="container-fluid">
+        <!-- Main Content -->
+        <div class="row">
+            <div class="col-12">
+                <!-- Card -->
+                <div class="card bg-transparent">
+                    <!-- Contact Header -->
+                    <div
+                        class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                        <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                            <!-- Add New Contact Btn -->
+                            <div class="add-new-contact mr-20">
+                                <h4 label class="font-20">CLIENT COMPANY BANK ACCOUNT INFORMATION</h4>
+                            </div>
+                            <!-- End Add New Contact Btn -->
+
+                           <!-- Search Form -->
+                           <div class="search-form flex-grow">
+                            <div class="theme-input-group style--two">
+                                <input id="dt-client-company-bank-search-input" type="text" class="theme-input-style"
+                                    placeholder="Search Here">
+                                <button type="button"><img src="/public/assets/img/svg/search-icon.svg" alt=""
+                                        class="svg"></button>
+                            </div>
+                            <!-- End Search Form -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="row">
+            <div class="col col-lg-12">
+                <!-- Base Control -->
+                <div class="form-element base-control mb-30">
+                    <!-- FINISHED PRODUCTS -->
+                    <div class="table-responsive">
+                        <!-- Invoice List Table -->
+                        <table id="dt-client-company-bank"
+                            class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Main Company Name</th>
+                                    <th>Client Company Name</th>
+                                    <th>Bank Name</th>
+                                    <th>Account No.</th>
+                                    <th>Branch Code</th>
+                                    <th>Branch Name</th>
+                                    <th>IFC Code</th>
+                                    <th>Branch Addess</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                        </table>
+                        <!-- End Invoice List Table -->
+                        <!-- End Form Group -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+
+                <!-- Input States -->
+                <div class="form-element base-control mb-30">
+                    <h4 class="font-20 mb-4">CLIENT COMPANY BANK </h4>
+
+                    <!-- Form -->
+                    <form class="needs-validation" novalidate>
+                        <!-- Form Group -->
+                        <input class="d-none" type="text" id="ID" name="ID">
+                        <div class="form-group mb-4">
+                            <label for="MainCompany" class="mb-2 black bold">Main Company Name</label>
+                            <!-- <input type="text" class="theme-input-style" id="MainCompany" name="MainCompany" placeholder="Type your Bank Name here" required> -->
+                            <div class="typeahead__container">
+                                <div class="typeahead__field">
+                                    <div class="typeahead__query">
+                                        <input type="text" autocomplete="off" class="theme-input-style" id="MainCompany"
+                                            name="MainCompany" placeholder="Search Main Company Name here">
+                                    </div>
+                                </div>
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                        </div>
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="ClientCompany" class="mb-2 black bold">Client Company Name</label>
+                            <!-- <input type="text" class="theme-input-style" id="ClientCompany" name="ClientCompany" placeholder="Type your Bank Name here" required> -->
+                            <div class="typeahead__container">
+                                <div class="typeahead__field">
+                                    <div class="typeahead__query">
+                                        <input type="text" autocomplete="off" class="theme-input-style"
+                                            id="ClientCompany" name="ClientCompany"
+                                            placeholder="Search Client Company Name here">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="BankName" class="mb-2 black bold">Bank Name</label>
+                            <input type="text" class="theme-input-style" id="BankName" name="BankName"
+                                placeholder="Type your Bank Name here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="BankAcNo" class="mb-2 black bold">Account No.</label>
+                            <input type="text" class="theme-input-style" id="BankAcNo" name="BankAcNo"
+                                placeholder="Type your Account No. here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="BranchCode" class="mb-2 black bold">Branch Code</label>
+                            <input type="text" class="theme-input-style" id="BranchCode" name="BranchCode"
+                                placeholder="Type your Branch Code here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="BranchName" class="mb-2 black bold">Branch Name</label>
+                            <input type="text" class="theme-input-style" id="BranchName" name="BranchName"
+                                placeholder="Type your Branch Name here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="IFSCode" class="mb-2 black bold">IFC Code</label>
+                            <input type="text" class="theme-input-style" id="IFSCode" name="IFSCode"
+                                placeholder="Type your IFC Code here" required>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+
+                        <!-- Form Group -->
+                        <div class="form-group mb-4">
+                            <label for="Address" class="mb-2 black bold d-block">Branch Addess</label>
+                            <textarea id="Address" name="Address" class="theme-input-style"
+                                placeholder="Type your Branch Addess Here" required></textarea>
+                            <div class="invalid-feedback">
+                                Oops! Not a valid information
+                            </div>
+                        </div>
+                        <!-- End Form Group -->
+                        <!-- Button Group -->
+                        <div class="button-group pt-1">
+                            <button type="submit" class="btn long">Submit</button>
+                            <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                        </div>
+                        <!-- End Button Group -->
+                    </form>
+                    <!-- End Form -->
+
+                </div>
+                <!-- End Input States -->
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- End Main Content -->
+<% include ../../partials/footer%>
+<% include ../../partials/page-footers/banking/client-company%>

@@ -1,0 +1,233 @@
+<% include ../../partials/header %>
+    <% include ../../partials/page-headers/company-profile%>
+        <% include ../../partials/sidebar%>
+            <!-- Main Content -->
+            <div class="main-content d-flex justify-content-center align-items-center">
+                <div class="container-fluid">
+                    <!-- Main Content -->
+                    <div class="row">
+                        <div class="col-12">
+                            <!-- Card -->
+                            <div class="card bg-transparent">
+                                <!-- Contact Header -->
+                                <div
+                                    class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                                    <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                                        <!-- Add New Contact Btn -->
+                                        <div class="add-new-contact mr-20">
+                                            <h4 label class="font-20">Finished Product</h4>
+                                        </div>
+                                        <!-- End Add New Contact Btn -->
+
+                                        <!-- Search Form -->
+                                        <div class="search-form flex-grow">
+                                            <div class="theme-input-group style--two">
+                                                <input id="dt-finished-product-search-input" type="text"
+                                                    class="theme-input-style" placeholder="Search Here">
+                                                <button type="button"><img src="/public/assets/img/svg/search-icon.svg"
+                                                        alt="" class="svg"></button>
+                                            </div>
+                                            <!-- End Search Form -->
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col col-lg-12">
+                                        <!-- Base Control -->
+                                        <div class="form-element base-control mb-30">
+                                            <!-- FINISHED PRODUCTS -->
+                                            <div class="table-responsive">
+                                                <!-- Invoice List Table -->
+                                                <table id="dt-finished-product"
+                                                    class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Date</th>
+                                                            <th>Product Name</th>
+                                                            <th>Model Code</th>
+                                                            <th>Model Name</th>
+                                                            <th>Product Size</th>
+                                                            <th>Wages</th>
+                                                            <th>Actions</th>
+                                                        </tr>
+                                                    </thead>
+                                                </table>
+                                                <!-- End Invoice List Table -->
+                                                <!-- End Form Group -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <!-- Base Control -->
+                                        <div class="form-element input-sizing mb-30">
+                                            <!-- Form -->
+                                            <form class="needs-validation" novalidate>
+                                                <input class="d-none" type="text" id="ID" name="ID">
+                                                <!-- <div class="contact-header-right d-flex align-items-center justify-content-end mt-3 mt-sm-0"> -->
+                                                <div class="form-group mb-4">
+                                                    <label for="ModelCode" class="mb-2 black bold">
+                                                        Product Model Date
+                                                    </label>
+                                                    <div class="dashboard-date style--two">
+                                                        <span class="input-group-addon">
+                                                            <img src="/public/assets/img/svg/calender.svg" alt=""
+                                                                class="svg">
+                                                        </span>
+                                                        <input type="text" name="ProductDate" id="ProductDate"
+                                                            placeholder="Product Model Date" required />
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="ProductName" class="mb-2 black bold">
+                                                        Product Name
+                                                    </label>
+                                                    <!-- <input type="text" class="theme-input-style" id="ProductName" name="ProductName"
+                                            placeholder=" Type Raw Material here"> -->
+                                                    <div class="typeahead__container">
+                                                        <div class="typeahead__field">
+                                                            <div class="typeahead__query">
+                                                                <input type="text" autocomplete="off"
+                                                                    class="theme-input-style" id="ProductName"
+                                                                    name="ProductName"
+                                                                    placeholder="Search Product Name here">
+                                                            </div>
+                                                        </div>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                </div>
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="ModelCode" class="mb-2 black bold">
+                                                        Model Code
+                                                    </label>
+                                                    <input type="text" class="theme-input-style" id="ModelCode"
+                                                        name="ModelCode" placeholder="Type Product Name  ">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="ModelName" class="mb-2 black bold">
+                                                        Model Name
+                                                    </label>
+                                                    <input type="text" class="theme-input-style" id="ModelName"
+                                                        name="ModelName" placeholder="Type Model Name   ">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="form-element input-sizing mb-30">
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="ProductSize" class="mb-2 black bold">
+                                                    Product Size
+                                                </label>
+                                                <!-- <input type="text" class="theme-input-style" id="ProductSize" name="ProductSize"
+                                            placeholder="Type Product"> -->
+                                                <div class="typeahead__container">
+                                                    <div class="typeahead__field">
+                                                        <div class="typeahead__query">
+                                                            <input type="text" autocomplete="off"
+                                                                class="theme-input-style" id="ProductSize"
+                                                                name="ProductSize"
+                                                                placeholder="Search Product Size here">
+                                                        </div>
+                                                    </div>
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                            </div>
+                                            <!-- Form Group -->
+                                            <div class="form-group mb-4">
+                                                <label for="WagesForOne" class="mb-2 black bold">
+                                                    Wages
+                                                </label>
+                                                <input type="text" class="theme-input-style" id="WagesForOne"
+                                                    name="WagesForOne" placeholder="Type  Wages for one Product Model ">
+                                                <div class="invalid-feedback">
+                                                    Oops! Not a valid information
+                                                </div>
+                                            </div>
+                                            <!-- End Form Group -->
+
+                                            <!-- Button Group -->
+                                            <div class="button-group pt-1">
+                                                <button type="submit" class="btn long">Submit</button>
+                                                <button type="reset"
+                                                    class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                            </div>
+                                        </div>
+                                        <!-- End Button Group -->
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Form -->
+                            <% include ../../partials/footer%>
+                                <% include ../../partials/page-footers/products/finished-products%>
+                                    <% include ../../partials/reports/footer%>
+
+
+                                        <script>
+                                            $(document).ready(function () {
+                                                $('#dt-finished-products').DataTable({
+                                                    "paging": false,
+                                                    "footerCallback": function (row, data, start, end, display) {
+                                                        var api = this.api(),
+                                                            data;
+
+                                                        // Remove the formatting to get integer data for summation
+                                                        var intVal = function (i) {
+                                                            return typeof i === 'string' ? i.replace(/[\$,]/g,
+                                                                '') * 1 : typeof i === 'number' ? i : 0;
+                                                        };
+                                                        var issuedQTYtotal = api.column(7).data().reduce(function (
+                                                            a, b) {
+                                                            return intVal(a) + intVal(b);
+                                                        }, 0);
+                                                        var issuedWTtotal = api.column(8).data().reduce(function (a,
+                                                            b) {
+                                                            return intVal(a) + intVal(b);
+                                                        }, 0);
+                                                        var excessTotal = api.column(16).data().reduce(function (a,
+                                                            b) {
+                                                            return intVal(a) + intVal(b);
+                                                        }, 0);
+                                                        var shortageTotal = api.column(17).data().reduce(function (
+                                                            a, b) {
+                                                            return intVal(a) + intVal(b);
+                                                        }, 0);
+
+                                                        // $(api.column(0).footer()).html('Total');
+                                                        // $(api.column(7).footer()).html(issuedQTYtotal);
+                                                        // $('#chart-issuedQty').html(issuedQTYtotal);
+                                                        // $(api.column(8).footer()).html(issuedWTtotal.toFixed(3));
+                                                        // $('#chart-issuedweight').html(issuedWTtotal.toFixed(3));
+                                                        // $(api.column(16).footer()).html(excessTotal.toFixed(3));
+                                                        // $(api.column(17).footer()).html(shortageTotal.toFixed(3));
+                                                    }
+                                                });
+
+                                                // Todo: Add search design
+                                                // $('#dt-daily-given-report_filter').addClass('theme-input-group');
+                                                // $('#dt-daily-given-report_filter label input').addClass('theme-input-style');
+
+                                            });
+                                        </script>

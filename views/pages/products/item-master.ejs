@@ -1,0 +1,310 @@
+<% include ../../partials/header %>
+<% include ../../partials/page-headers/company-profile%>
+<% include ../../partials/sidebar%>
+<!-- Main Content -->
+<div class="main-content d-flex justify-content-center align-items-center">
+    <div class="container-fluid">
+        <!-- Main Content -->
+        <div class="row">
+            <div class="col-12">
+                <!-- Card -->
+                <div class="card bg-transparent">
+                    <!-- Contact Header -->
+                    <div
+                        class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                        <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                            <!-- Add New Contact Btn -->
+                            <div class="add-new-contact mr-20">
+                                <h4 label class="font-20">Item Master</h4>
+                            </div>
+                            <!-- End Add New Contact Btn -->
+
+                            <!-- Search Form -->
+                            <form action="#" class="search-form flex-grow">
+                                <div class="theme-input-group style--two">
+                                    <input type="text" class="theme-input-style" placeholder="Search Here">
+
+                                    <button type="submit"><img src="/public/assets/img/svg/search-icon.svg" alt=""
+                                            class="svg"></button>
+                                </div>
+                                <!-- End Search Form -->
+                            </form>
+                        </div>
+                        <!-- Form -->
+                        <form class="needs-validation" novalidate>
+                            <div
+                                class="contact-header-right d-flex align-items-center justify-content-end mt-3 mt-sm-0">
+                                <div class="dashboard-date style--two">
+                                    <span class="input-group-addon">
+                                        <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                    </span>
+                                    <input type="text" name="ProductModelDate" id="ProductModelDate"
+                                        placeholder="Product Model Date" required />
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+
+                                <!-- Delete Mail -->
+                                <div class="delete_mail">
+                                    <a href="#"><img src="/public/assets/img/svg/delete.svg" alt="" class="svg"></a>
+                                </div>
+                                <!-- End Delete Mail -->
+                            </div>
+                    </div>
+                    <div class="row">
+                        <div class="col col-lg-12">
+                            <!-- Base Control -->
+                            <div class="form-element base-control mb-30">
+                                <!-- FINISHED PRODUCTS -->
+                                <div class="table-responsive">
+                                    <!-- Invoice List Table -->
+                                    <table id="dt-daily-given-report"
+                                        class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>OrderNo
+                                                    <img src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                        class="svg"></th>
+                                                <th>OrderDate
+                                                    <img src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                        class="svg"></th>
+                                                <th>CustomerName
+                                                    <img src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                        class="svg"></th>
+                                                <th>ProductName
+                                                    <img src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                        class="svg"></th>
+                                                <th>ProductModel
+                                                    <img src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                        class="svg"></th>
+                                                <th>ProductCode
+                                                    <img src="/public/assets/img/svg/table-down-arrow.svg" alt=""
+                                                        class="svg"></th>
+                                            </tr>
+                                        </thead>
+                                        <tdody>
+                                            <tr>
+                                                <td>23123</td>
+                                                <td>01-12-2012</td>
+                                                <td>CROCHET STOCK</td>
+                                                <td>CROCHETED DRESS</td>
+                                                <td>PANSY DRESS</td>
+                                                <td>C MIX</td>
+                                                <!-- <td></td> -->
+                                            </tr>
+                                            <tr>
+                                                <td>23124</td>
+                                                <td>01-12-2013</td>
+                                                <td>CROCHET STOCK</td>
+                                                <td>CROCHETED DRESS</td>
+                                                <td>PANSY DRESS</td>
+                                                <td>C MIX</td>
+                                                <!-- <td></td> -->
+                                            </tr>
+                                            <tr>
+                                                <td>23125</td>
+                                                <td>01-12-2013</td>
+                                                <td>CROCHET STOCK</td>
+                                                <td>CROCHETED DRESS</td>
+                                                <td>PANSY DRESS</td>
+                                                <td>C MIX</td>
+                                                <!-- <td></td> -->
+                                            </tr>
+                                        </tdody>
+                                    </table>
+                                    <!-- End Invoice List Table -->
+                                    <!-- End Form Group -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <!-- Base Control -->
+                            <div class="form-element input-sizing mb-30">
+                                <form class="needs-validation" novalidate>
+                                    <!-- <h4 class="font-20 mb-4">Item Master
+                    </h4> -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="RawMaterialType" class="mb-2 black bold">
+                                            Date
+                                        </label>
+                                        <div class="dashboard-date style--two">
+                                            <span class="input-group-addon">
+                                                <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                            </span>
+                                            <input type="text" name="ItemMasterDate" id="ItemMasterDate"
+                                                placeholder="Select Date" />
+                                            <div class="invalid-feedback">
+                                                Oops! Not a valid information
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End Date Picker -->
+
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="RawMaterialType" class="mb-2 black bold">
+                                            Raw Material Type
+                                        </label>
+                                        <input type="text" class="theme-input-style" id="RawMaterialType"
+                                            name="RawMaterialType" placeholder=" Type Raw Material here">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="ProductName" class="mb-2 black bold">
+                                            Product Name
+                                        </label>
+                                        <input type="text" class="theme-input-style" id="ProductName" name="ProductName"
+                                            placeholder="Type Product Name  ">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="ModelCode" class="mb-2 black bold">
+                                            Model Code
+                                        </label>
+                                        <input type="text" class="theme-input-style" id="ModelCode" name="ModelCode"
+                                            placeholder="Type Model Code ">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                                    <!-- Form Group -->
+                                    <div class="form-group mb-4">
+                                        <label for="ModelName" class="mb-2 black bold">
+                                            Model Name
+                                        </label>
+                                        <input type="text" class="theme-input-style" id="ModelName" name="ModelName"
+                                            placeholder="Type   Model Name   ">
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Form Group -->
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <!-- Base Control -->
+                            <div class="form-element input-sizing mb-30">
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="ProductSize" class="mb-2 black bold">Product Size </label>
+                                    <input type="text" class="theme-input-style" id="ProductSize" name="ProductSize"
+                                        placeholder="Type Product Size  ">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for=" RawMaterialStock " class="mb-2 black bold">
+                                        Raw Material Stock
+                                    </label>
+                                    <input type="text" class="theme-input-style" id="RawMaterialStock"
+                                        name="RawMaterialStock" placeholder="Show Raw Material Stock ">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="RequiredRaw" class="mb-2 black bold">
+                                        Required Raw
+                                    </label>
+                                    <input type="text" class="theme-input-style" id="RequiredRaw" name="RequiredRaw"
+                                        placeholder="Type Required Raw Weight / Item">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="WagesForOne" class="mb-2 black bold">
+                                        Wages for one
+                                    </label>
+                                    <input type="text" class="theme-input-style" id="WagesForOne" name="WagesForOne"
+                                        placeholder="Type  Wages for one Product Model ">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+
+                                <!-- Button Group -->
+                                <div class="button-group pt-1">
+                                    <button type="submit" class="btn long">Submit</button>
+                                    <button type="reset" class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                </div>
+                            </div>
+                            <!-- End Button Group -->
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- End Form -->
+
+
+
+                <% include ../../partials/footer%>
+                <% include ../../partials/page-footers/products/item-master%>
+                <% include ../../partials/reports/footer%>
+
+
+                <script>
+                    $(document).ready(function () {
+                        $('#dt-item-master').DataTable({
+                            "paging": false,
+                            "footerCallback": function (row, data, start, end, display) {
+                                var api = this.api(),
+                                    data;
+
+                                // Remove the formatting to get integer data for summation
+                                var intVal = function (i) {
+                                    return typeof i === 'string' ? i.replace(/[\$,]/g, '') * 1 :
+                                        typeof i === 'number' ? i : 0;
+                                };
+                                var issuedQTYtotal = api.column(7).data().reduce(function (a, b) {
+                                    return intVal(a) + intVal(b);
+                                }, 0);
+                                var issuedWTtotal = api.column(8).data().reduce(function (a, b) {
+                                    return intVal(a) + intVal(b);
+                                }, 0);
+                                var excessTotal = api.column(16).data().reduce(function (a, b) {
+                                    return intVal(a) + intVal(b);
+                                }, 0);
+                                var shortageTotal = api.column(17).data().reduce(function (a, b) {
+                                    return intVal(a) + intVal(b);
+                                }, 0);
+
+                                // $(api.column(0).footer()).html('Total');
+                                // $(api.column(7).footer()).html(issuedQTYtotal);
+                                // $('#chart-issuedQty').html(issuedQTYtotal);
+                                // $(api.column(8).footer()).html(issuedWTtotal.toFixed(3));
+                                // $('#chart-issuedweight').html(issuedWTtotal.toFixed(3));
+                                // $(api.column(16).footer()).html(excessTotal.toFixed(3));
+                                // $(api.column(17).footer()).html(shortageTotal.toFixed(3));
+                            }
+                        });
+
+                        // Todo: Add search design
+                        // $('#dt-daily-given-report_filter').addClass('theme-input-group');
+                        // $('#dt-daily-given-report_filter label input').addClass('theme-input-style');
+
+                    });
+                </script>

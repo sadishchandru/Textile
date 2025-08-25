@@ -1,0 +1,492 @@
+<% include ../../partials/header %>
+<% include ../../partials/page-headers/company-profile%>
+<% include ../../partials/sidebar%>
+<!-- Main Content -->
+<div class="main-content d-flex justify-content-center align-items-center">
+    <div class="container-fluid">
+        <!-- Main Content -->
+        <div class="row">
+            <div class="col-12">
+                <!-- Card -->
+                <div class="card bg-transparent">
+                    <!-- Contact Header -->
+                    <div
+                        class="contact-header d-flex align-items-sm-center media flex-column flex-sm-row bg-white mb-30">
+                        <div class="contact-header-left media-body d-flex align-items-center mr-4">
+                            <!-- Add New Contact Btn -->
+                            <div class="add-new-contact mr-20">
+                                <h4 label class="font-20">EMPLOYEE DETAILS</h4>
+                            </div>
+                            <!-- End Add New Contact Btn -->
+
+                            <!-- Search Form -->
+                            <form action="#" class="search-form flex-grow">
+                                <div class="theme-input-group style--two">
+                                    <input type="text" class="theme-input-style" placeholder="Search Here">
+
+                                    <button type="submit"><img src="/public/assets/img/svg/search-icon.svg" alt=""
+                                            class="svg"></button>
+                                </div>
+                                <!-- End Search Form -->
+                            </form>
+                        </div>
+                        <div class="contact-header-right d-flex align-items-center justify-content-end mt-3 mt-sm-0">
+                        </div>
+                        <!-- Delete Mail -->
+                        <div class="delete_mail">
+                            <a href="#"><img src="/public/assets/img/svg/delete.svg" alt="" class="svg"></a>
+                        </div>
+                        <!-- End Delete Mail -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col col-lg-12">
+                <!-- Base Control -->
+                <div class="form-element base-control mb-30">
+                    <!-- FINISHED PRODUCTS -->
+                    <div class="table-responsive">
+                        <!-- Invoice List Table -->
+                        <table id="dt-daily-given-report"
+                            class="text-nowrap bg-white dh-table table-sm table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Main Company Name
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                    <th>Director Name
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                    <th>Company Code
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                    <th>Company Name
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                    <th>Starting Date
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                    <th>Email Address
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                    <th>Nature of Business
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                    <th>Telephone
+                                        <img src="/public/assets/img/svg/table-down-arrow.svg" alt="" class="svg">
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tdody>
+                                <tr>
+                                    <td>101</td>
+                                    <td>01-12-2012</td>
+                                    <td>AUROMICS TRUST</td>
+                                    <td>GOMATHY</td>
+                                    <td>AUROVILLE WOMENS KNITTING SOCEITY</td>
+                                    <td>Clare 01</td>
+                                    <!-- <td></td> -->
+                                </tr>
+                                <tr>
+                                    <td>102</td>
+                                    <td>01-12-2013</td>
+                                    <td>CROCHET STOCK</td>
+                                    <td>CROCHETED DRESS</td>
+                                    <td>PANSY DRESS</td>
+                                    <td>C MIX</td>
+                                    <!-- <td></td> -->
+                                </tr>
+                                <tr>
+                                    <td>103</td>
+                                    <td>01-12-2013</td>
+                                    <td>CROCHET STOCK</td>
+                                    <td>CROCHETED DRESS</td>
+                                    <td>PANSY DRESS</td>
+                                    <td>C MIX</td>
+                                    <!-- <td></td> -->
+                                </tr>
+                            </tdody>
+                        </table>
+                        <!-- End Invoice List Table -->
+                        <!-- End Form Group -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+            <div class="row">
+                <div class="col-lg-6">
+                    <!-- Base Control -->
+                    <div class="form-element base-control mb-30">
+                        <h4 class="font-20 mb-4">EMPLOYEE DETAILS</h4>
+                        <h4 label class="font-20 mb-4">Company Information</h4>
+                        <!-- Form -->
+                        <form class="needs-validation" novalidate>
+                            <div class="form-group mb-4">
+                                <label for="MainCompanyName" class="mb-2 black bold">Main Company
+                                    Name</label>
+                                <input type="text" class="theme-input-style" id="MainCompanyName" name="MainCompanyName"
+                                    placeholder="Search Main Company Name here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="MainCompanyDirectorName" class="mb-2 black bold">Director
+                                    Name</label>
+                                <input type="text" class="theme-input-style" id="MainCompanyDirectorName"
+                                    name="MainCompanyDirectorName" placeholder="Type your Director Name here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="ClientCompanyName" class="mb-2 black bold">Client Company
+                                    Name</label>
+                                <input type="text" class="theme-input-style" id="ClientCompanyName"
+                                    name="ClientCompanyName" placeholder="Type your Client Company Name here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="ClientContractorName" class="mb-2 black bold">Contractor
+                                    Name</label>
+                                <input type="text" class="theme-input-style" id="ClientContractorName"
+                                    name="ClientContractorName" placeholder="Type your Contractor Name here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="SubClientCompanyCode" class="mb-2 black bold">Sub Client Company
+                                    Code</label>
+                                <input type="text" class="theme-input-style" id="SubClientCompanyCode"
+                                    name="SubClientCompanyCode" placeholder="Type your Sub Client Company Code here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="SubClientCompanyName" class="mb-2 black bold">Sub Client Company
+                                    Name</label>
+                                <input type="text" class="theme-input-style" id="SubClientCompanyName"
+                                    name="SubClientCompanyName" placeholder="Type your Sub Client Company Name here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="EmployeeCode" class="mb-2 black bold">Employee Code</label>
+                                <input type="text" class="theme-input-style" id="EmployeeCode" name="EmployeeCode"
+                                    placeholder="Type Employee Code here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="EmployeeName" class="mb-2 black bold">Employee Name</label>
+                                <input type="text" class="theme-input-style" id="EmployeeName" name="EmployeeName"
+                                    placeholder="Type your Employee Name here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            
+                    </div>
+                    <!-- End Base Control -->
+
+                    <!-- Base Contact Information-->
+                    <div class="form-element input-sizing">
+                        <h4 class="font-20 mb-4">Contact Information</h4>
+
+                        
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="PermanentAddess" class="mb-2 black bold d-block">Permanent
+                                    Addess</label>
+                                <textarea id="PermanentAddess" class="theme-input-style" name="PermanentAddess"
+                                    placeholder="Type your Permanent Addess Here"></textarea>
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="PVillageArea" class="mb-2 black bold">Village / Area</label>
+                                <input type="text" class="theme-input-style" id="PVillageArea" name="PVillageArea"
+                                    placeholder="Type Village / Area here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="CorrespondenceAddress" class="mb-2 black bold d-block">Correspondence
+                                    Address</label>
+                                <textarea id="CorrespondenceAddress" class="theme-input-style"
+                                    name="CorrespondenceAddress"
+                                    placeholder="Type your Correspondence Addess Here"></textarea>
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="CVillageArea" class="mb-2 black bold">Village / Area</label>
+                                <input type="text" class="theme-input-style" id="CVillageArea" name="CVillageArea"
+                                    placeholder="Type Village / Area here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- End Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="EmailAddress" class="mb-2 black bold">Email Address</label>
+                                <input type="email" class="theme-input-style" id="EmailAddress" name="EmailAddress"
+                                    placeholder="Type your email here">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="EmployeeTelephone" class="mb-2 black bold">Telephone</label>
+                                <input type="tel" class="theme-input-style" id="EmployeeTelephone"
+                                    name="EmployeeTelephone" placeholder="09 6548 6598">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            
+                    </div>
+                    <!-- End Input Sizing -->
+                </div>
+                <div class="col-lg-6">
+                    <!-- IDENTITY PROOF -->
+                    <div class="form-element base-control mb-30">
+                        <h4 class="font-20 mb-4">Identity Proof</h4>
+
+                        
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="AadharCardNo" class="mb-2 bold">Aadhar Card No</label>
+                                <input type="text" class="theme-input-style" id="AadharCardNo" name="AadharCardNo"
+                                    placeholder="Type your Aadhar Card No">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="VoterId" class="mb-2 bold">Voter ID</label>
+                                <input type="text" class="theme-input-style" id="VoterId" name="VoterId"
+                                    placeholder="Type Voter ID.">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="DrivingLicenseNo" class="mb-2 bold">Driving License
+                                    Number</label>
+                                <input type="text" class="theme-input-style" id="DrivingLicenseNo"
+                                    name="DrivingLicenseNo" placeholder="Type your Driving License Number">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="PANNO" class="mb-2 bold">PAN No</label>
+                                <input type="text" class="theme-input-style" id="PANNO" name="PANNO"
+                                    placeholder="Type your PAN No.">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="PassPortNo" class="mb-2 bold">PassPort Number</label>
+                                <input type="text" class="theme-input-style" id="PassPortNo" name="PassPortNo"
+                                    placeholder="Type your PassPort Number">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <label for="IdentityMarks" class="mb-2 bold">Identity Marks</label>
+                                <input type="text" class="theme-input-style" id="IdentityMarks" name="IdentityMarks"
+                                    placeholder="Type your Identity Marks">
+                                <div class="invalid-feedback">
+                                    Oops! Not a valid information
+                                </div>
+                            </div>
+                            <!-- End Form Group -->
+                    </div>
+                    <!-- Base Contact Information-->
+                    <div class="form-element input-sizing">
+                        <h4 class="font-20 mb-4">Other Information</h4>
+                        
+                            <!-- Form Group -->
+                            <div class="form-group mb-4">
+                                <div class="form-group mb-4">
+                                    <label class="mb-2 font-14 black bold">Birth Date</label>
+                                    <!-- Date Picker -->
+                                    <div class="dashboard-date style--two">
+                                        <span class="input-group-addon">
+                                            <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                        </span>
+                                        <input type="text" name="DateOfBirth" id="DateOfBirth"
+                                            placeholder="Select Date" />
+                                        <div class="invalid-feedback">
+                                            Oops! Not a valid information
+                                        </div>
+                                    </div>
+                                    <!-- End Date Picker -->
+                                </div>
+                                <!-- Form Group -->
+                                <div class="form-group">
+                                    <label for="Gender" class="font-14 bold mb-2">Gender</label>
+                                    <select class="form-control" id="Gender" name="Gender"
+                                        placeholder="Type Male / Female">
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                    </select>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="BloodGroup" class="mb-2 bold">BloodGroup</label>
+                                    <input type="text" class="theme-input-style" id="BloodGroup" name="BloodGroup"
+                                        placeholder="Type BloodGroup here">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="FathersHusbandName" class="mb-2 bold">Fathers / Husband
+                                        Name</label>
+                                    <input type="text" class="theme-input-style" id="FathersHusbandName"
+                                        name="FathersHusbandName" placeholder="Type Fathers / Husband Name here">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="MotherName" class="mb-2 bold">Mother Name</label>
+                                    <input type="text" class="theme-input-style" id="MotherName" name="MotherName"
+                                        placeholder="Type Mother Name here">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <label for="MaritalStatus" class="mb-2 bold">Marital Status</label>
+                                    <input type="text" class="theme-input-style" id="MaritalStatus" name="MaritalStatus"
+                                        placeholder="Type Marital Status here">
+                                    <div class="invalid-feedback">
+                                        Oops! Not a valid information
+                                    </div>
+                                </div>
+                                <!-- End Form Group -->
+                                <!-- Form Group -->
+                                <div class="form-group mb-4">
+                                    <div class="form-group mb-4">
+                                        <label class="mb-2 font-14 black bold">Joining Date</label>
+                                        <!-- Date Picker -->
+                                        <div class="dashboard-date style--two">
+                                            <span class="input-group-addon">
+                                                <img src="/public/assets/img/svg/calender.svg" alt="" class="svg">
+                                            </span>
+                                            <input type="text" name="JoiningDate" id="JoiningDate"
+                                                placeholder="Select Date" />
+                                            <div class="invalid-feedback">
+                                                Oops! Not a valid information
+                                            </div>
+                                        </div>
+                                        <!-- End Date Picker -->
+                                        <!-- Form Group -->
+                                        <div class="form-group mb-4">
+                                            <div class="form-group mb-4">
+                                                <label class="mb-2 font-14 black bold">Resigning
+                                                    Date</label>
+                                                <!-- Date Picker -->
+                                                <div class="dashboard-date style--two">
+                                                    <span class="input-group-addon">
+                                                        <img src="/public/assets/img/svg/calender.svg" alt=""
+                                                            class="svg">
+                                                    </span>
+                                                    <input type="text" name="ResigningDate" id="ResigningDate"
+                                                        placeholder="Select Date" />
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Date Picker -->
+
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="ResigningReason" class="mb-2 bold">Resigning
+                                                        Reason</label>
+                                                    <input type="text" class="theme-input-style" id="ResigningReason"
+                                                        name="ResigningReason" placeholder="Type Resigning Reason here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+
+
+                                                <!-- Button Group -->
+                                                <div class="button-group pt-1">
+                                                    <button type="submit" class="btn long">Submit</button>
+                                                    <button type="reset"
+                                                        class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                                </div>
+                                                <!-- End Button Group -->
+                                            </div>
+                                        </div>
+                                        <!-- End Input States -->
+                                    </div>
+                                </div>
+                        </form>
+                    </div>
+
+                </div>
+                <!-- End Main Content -->
+                <% include ../../partials/footer%>
+                <% include ../../partials/page-footers/masters/employee-details%>

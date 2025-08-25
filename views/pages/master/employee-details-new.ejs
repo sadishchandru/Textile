@@ -1,0 +1,1274 @@
+<% include ../../partials/header %>
+    <% include ../../partials/page-headers/company-profile%>
+        <% include ../../partials/sidebar%>
+            <!-- Main Content -->
+            <div class="main-content">
+                <div class="container-fluid">
+                    <div class="card mb-30">
+                        <!-- Form -->
+                        <!-- <form action="#"> -->
+                        <h4 class="font-20 smartwizard2-top-title">EMPLOYEE DETAILS</h4>
+                        <div id="smartwizard2">
+                            <ul class="nav">
+                                <li>
+                                    <a class="nav-link" href="#stepp-1">
+                                        <i class="icofont-user-alt-7"></i>
+                                        <span class="d-block">Personal</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-link" href="#stepp-2">
+                                        <i class="icofont-card"></i>
+                                        <span class="d-block">Finance</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-link" href="#stepp-3">
+                                        <i class="icofont-building"></i>
+                                        <span class="d-block">Family</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-link" href="#stepp-4">
+                                        <i class="icofont-bullet"></i>
+                                        <span class="d-block">Nominee</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-link" href="#stepp-5">
+                                        <i class="icofont-check-circled"></i>
+                                        <span class="d-block">Review & Submit</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-link" href="#stepp-6">
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <div class="tab-content">
+                                <div id="stepp-1" class="tab-pane p-0" role="tabpanel">
+                                    <!-- User Details -->
+                                    <div class="card-body p-0">
+                                        <h4 class="font-20 mb-20">Company Information & Personal Identity Proof</h4>
+                                        <form class="needs-validation" novalidate>
+                                            <div class="row">
+                                                <div class="col-lg-4">
+                                                    <!-- Form Group -->
+                                                    <input class="d-none" type="text" id="ID" name="ID">
+                                                    <div class="form-group mb-4">
+                                                        <label for="MainCompanyName" class="mb-2 black bold">Main
+                                                            Company
+                                                            Name</label>
+                                                        <div class="typeahead__container">
+                                                            <div class="typeahead__field">
+                                                                <div class="typeahead__query">
+                                                                    <input autocomplete="off" type="text"
+                                                                        class="theme-input-style" id="MainCompanyName"
+                                                                        name="MainCompanyName"
+                                                                        placeholder="Search Main Company Name here">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="MainCompanyDirectorName"
+                                                            class="mb-2 black bold">Director
+                                                            Name</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="MainCompanyDirectorName" name="MainCompanyDirectorName"
+                                                            placeholder="Show Director Name here" readonly>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="ClientCompanyName" class="mb-2 black bold">Client
+                                                            Company
+                                                            Name</label>
+                                                        <div class="typeahead__container">
+                                                            <div class="typeahead__field">
+                                                                <div class="typeahead__query">
+                                                                    <input autocomplete="off" type="text"
+                                                                        class="theme-input-style" id="ClientCompanyName"
+                                                                        name="ClientCompanyName"
+                                                                        placeholder="Type your Client Company Name here">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="ClientContractorName"
+                                                            class="mb-2 black bold">Contractor
+                                                            Name</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="ClientContractorName" name="ClientContractorName"
+                                                            placeholder="Show Contractor Name here" readonly>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="SubClientCompanyCode" class="mb-2 black bold">Sub
+                                                            Client Company
+                                                            Code</label>
+                                                        <div class="typeahead__container">
+                                                            <div class="typeahead__field">
+                                                                <div class="typeahead__query">
+                                                                    <input autocomplete="off" type="text"
+                                                                        class="theme-input-style"
+                                                                        id="SubClientCompanyCode"
+                                                                        name="SubClientCompanyCode"
+                                                                        placeholder="Type your Sub Client Company Code here">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="SubClientCompanyName" class="mb-2 black bold">Sub
+                                                            Client Company
+                                                            Name</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="SubClientCompanyName" name="SubClientCompanyName"
+                                                            placeholder="Show Sub Client Company Name here" readonly>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="EmployeeCode" class="mb-2 black bold">Employee
+                                                            Code</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="EmployeeCode" name="EmployeeCode"
+                                                            placeholder="Type Employee Code here">
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="EmployeeName" class="mb-2 black bold">Employee
+                                                            Name</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="EmployeeName" name="EmployeeName"
+                                                            placeholder="Type your Employee Name here">
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="PermanentAddess"
+                                                            class="mb-2 black bold d-block">Permanent
+                                                            Addess</label>
+                                                        <textarea id="PermanentAddess" class="theme-input-style"
+                                                            name="PermanentAddess"
+                                                            placeholder="Type your Permanent Addess Here"></textarea>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="PVillageArea" class="mb-2 black bold">Village /
+                                                            Area</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="PVillageArea" name="PVillageArea"
+                                                            placeholder="Type Village / Area here">
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="CorrespondenceAddress"
+                                                            class="mb-2 black bold d-block">Correspondence
+                                                            Address</label>
+                                                        <textarea id="CorrespondenceAddress" class="theme-input-style"
+                                                            name="CorrespondenceAddress"
+                                                            placeholder="Type your Correspondence Addess Here"></textarea>
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="CVillageArea" class="mb-2 black bold">Village /
+                                                            Area</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="CVillageArea" name="CVillageArea"
+                                                            placeholder="Type Village / Area here">
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="EmailAddress" class="mb-2 black bold">Email
+                                                            Address</label>
+                                                        <input autocomplete="off" type="email" class="theme-input-style"
+                                                            id="EmailAddress" name="EmailAddress"
+                                                            placeholder="Type your email here">
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <label for="EmployeeTelephone" class="mb-2 black bold">Employee
+                                                            Telephone</label>
+                                                        <input autocomplete="off" type="text" class="theme-input-style"
+                                                            id="EmployeeTelephone" name="EmployeeTelephone"
+                                                            placeholder="Type Employee Telephone here">
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                </div>
+
+                                                <div class="row">
+                                                    <div class="col-lg-8">
+                                                        <!-- <h4 class="font-20 mb-4">Identity Proof</h4> -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="AadharCardNo" class="mb-2 black bold">Aadhar
+                                                                Card No</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="AadharCardNo"
+                                                                name="AadharCardNo"
+                                                                placeholder="Type your Aadhar Card No">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="VoterId" class="mb-2 black bold">Voter
+                                                                ID</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="VoterId" name="VoterId"
+                                                                placeholder="Type Voter ID.">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="DrivingLicenseNo"
+                                                                class="mb-2 black bold">Driving
+                                                                License
+                                                                Number</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="DrivingLicenseNo"
+                                                                name="DrivingLicenseNo"
+                                                                placeholder="Type your Driving License Number">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="PANNO" class="mb-2 bold">PAN No</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="PANNO" name="PANNO"
+                                                                placeholder="Type your PAN No.">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="PassPortNo" class="mb-2 black bold">PassPort
+                                                                Number</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="PassPortNo"
+                                                                name="PassPortNo"
+                                                                placeholder="Type your PassPort Number">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="IdentityMarks" class="mb-2 black bold">Identity
+                                                                Marks</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="IdentityMarks"
+                                                                name="IdentityMarks"
+                                                                placeholder="Type your Identity Marks">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <label class="mb-2 font-14 black bold">Birth Date</label>
+                                                        <!-- Date Picker -->
+                                                        <div class="dashboard-date style--two">
+                                                            <span class="input-group-addon">
+                                                                <img src="/public/assets/img/svg/calender.svg" alt=""
+                                                                    class="svg">
+                                                            </span>
+                                                            <input autocomplete="off" type="text" name="DateOfBirth"
+                                                                id="DateOfBirth" placeholder="Select Date" />
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Date Picker -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group">
+                                                            <label for="Gender" class="font-14 bold mb-2">Gender</label>
+                                                            <select class="form-control" id="Gender" name="Gender"
+                                                                placeholder="Type Male / Female">
+                                                                <option value="male">Male</option>
+                                                                <option value="female">Female</option>
+                                                            </select>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="BloodGroup" class="mb-2 bold">BloodGroup</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="BloodGroup"
+                                                                name="BloodGroup" placeholder="Type BloodGroup here">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="FathersHusbandName" class="mb-2 bold">Fathers /
+                                                                Husband
+                                                                Name</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="FathersHusbandName"
+                                                                name="FathersHusbandName"
+                                                                placeholder="Type Fathers / Husband Name here">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="MotherName" class="mb-2 bold">Mother
+                                                                Name</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="MotherName"
+                                                                name="MotherName" placeholder="Type Mother Name here">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="MaritalStatus" class="mb-2 bold">Marital
+                                                                Status</label>
+                                                            <input autocomplete="off" type="text"
+                                                                class="theme-input-style" id="MaritalStatus"
+                                                                name="MaritalStatus"
+                                                                placeholder="Type Marital Status here">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label class="mb-2 font-14 black bold">Joining Date</label>
+                                                            <!-- Date Picker -->
+                                                            <div class="dashboard-date style--two">
+                                                                <span class="input-group-addon">
+                                                                    <img src="/public/assets/img/svg/calender.svg"
+                                                                        alt="" class="svg">
+                                                                </span>
+                                                                <input autocomplete="off" type="text" name="JoiningDate"
+                                                                    id="JoiningDate" placeholder="Select Date" />
+                                                                <div class="invalid-feedback">
+                                                                    Oops! Not a valid information
+                                                                </div>
+                                                            </div>
+                                                            <!-- End Date Picker -->
+                                                        </div>
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label class="mb-2 font-14 black bold">Resigning
+                                                                Date</label>
+                                                            <!-- Date Picker -->
+                                                            <div class="dashboard-date style--two">
+                                                                <span class="input-group-addon">
+                                                                    <img src="/public/assets/img/svg/calender.svg"
+                                                                        alt="" class="svg">
+                                                                </span>
+                                                                <input autocomplete="off" type="text"
+                                                                    name="ResigningDate" id="ResigningDate"
+                                                                    placeholder="Select Date" />
+                                                                <div class="invalid-feedback">
+                                                                    Oops! Not a valid information
+                                                                </div>
+                                                            </div>
+                                                            <!-- End Date Picker -->
+                                                        </div>
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label for="ResigningReason"
+                                                                class="mb-2 black bold">Resigning
+                                                                Reason</label>
+                                                            <textarea autocomplete="off" type="text"
+                                                                class="theme-input-style" id="ResigningReason"
+                                                                name="ResigningReason"
+                                                                placeholder="Type Resigning Reason here"></textarea>
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                        <!-- End Form Group -->
+                                                    </div>
+                                                </div>
+
+
+                                                <!-- <div class="row"> -->
+                                                <div class="col-lg-2">
+                                                    <!-- Form Group -->
+                                                    <div class="form-group mb-4">
+                                                        <div class="col-xl-4">
+                                                            <div
+                                                                class="upload-avatar d-xl-flex align-items-center flex-column">
+
+                                                                <div>
+                                                                    <div
+                                                                        class="attach-file style--two rounded-0 align-items-end mb-3">
+                                                                        <img src="/public/assets/img/img-placeholder.png"
+                                                                            class="profile-avatar" alt="">
+                                                                        <div class="upload-button mb-20">
+                                                                            <img src="/public/assets/img/svg/gallery.svg"
+                                                                                alt="" class="svg mr-2">
+                                                                            <span>Upload Photo</span>
+                                                                            <input class="file-input" type="file"
+                                                                                id="fileUpload" accept="image/*">
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="content">
+                                                                        <h4 class="mb-2">Upload a Photo</h4>
+                                                                        <p class="font-12 c4">Allowed JPG, GIF or
+                                                                            PNG.
+                                                                            Max size
+                                                                            <br /> of 800kB
+                                                                        </p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                    </div>
+                                </div>
+                                <!-- </div> -->
+
+
+
+
+
+                                <div id="stepp-2" class="tab-pane p-0" role="tabpanel">
+                                    <!-- Address-->
+                                    <div class="card-body p-0">
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <!-- Form Group -->
+                                                <h4 class="font-20 mb-20">Banking Info</h4>
+                                                <div class="form-group mb-4">
+                                                    <label for="EmployeeBankName" class="mb-2 black bold">Bank
+                                                        Name</label>
+                                                    <input type="text" class="theme-input-style" id="EmployeeBankName"
+                                                        name="EmployeeBankName" placeholder="Type Bank Name here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="BankAddress" class="mb-2 black bold">Bank
+                                                        Address</label>
+                                                    <input type="text" class="theme-input-style" id="BankAddress"
+                                                        name="BankAddress" placeholder="Type Bank Address here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="SalaryACNO" class="mb-2 black bold">Salary AC
+                                                        NO</label>
+                                                    <input type="text" class="theme-input-style" id="SalaryACNO"
+                                                        name="SalaryACNO" placeholder="Type Salary AC NO here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="PaymentMode" class="mb-2 black bold">Payment
+                                                        Mode</label>
+                                                    <select class="form-control" id="PaymentMode" name="PaymentMode">
+                                                        <option value=" ">Select Payment Mode</option>
+                                                        <option value="adjustment">Adjustment</option>
+                                                        <option value="cash">Cash</option>
+                                                        <option value="cheque">Cheque</option>
+                                                        <option value="transfer">Transfer</option>
+                                                    </select>
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="AccountType" class="mb-2 black bold">Account
+                                                        Type</label>
+                                                    <select class="form-control" id="AccountType" name="AccountType">
+                                                        <option value=" ">Select Account Type</option>
+                                                        <option value="current">Current</option>
+                                                        <option value="savings">Savings</option>
+                                                    </select>
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="BankReFNo" class="mb-2 black bold">Bank ReF
+                                                        No</label>
+                                                    <input type="text" class="theme-input-style" id="BankReFNo"
+                                                        name="BankReFNo" placeholder="Type Bank ReF No here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="WardCircleRange" class="mb-2 black bold">Ward /
+                                                        Circle /
+                                                        Range</label>
+                                                    <input type="text" class="theme-input-style" id="WardCircleRange"
+                                                        name="WardCircleRange"
+                                                        placeholder="Type Ward / Circle / Range here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <h4 class="font-20 mb-20">LIC Information</h4>
+                                                <div class="form-group mb-4">
+                                                    <label for="PolicyNo" class="mb-2 black bold">Policy No</label>
+                                                    <input type="text" class="theme-input-style" id="PolicyNo"
+                                                        name="PolicyNo" placeholder="Type Policy No here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="PolicyTerm" class="mb-2 black bold">Policy
+                                                        Term</label>
+                                                    <input type="text" class="theme-input-style" id="PolicyTerm"
+                                                        name="PolicyTerm" placeholder="Type Policy Term here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="LICID" class="mb-2 black bold">LIC ID</label>
+                                                    <input type="text" class="theme-input-style" id="LICID" name="LICID"
+                                                        placeholder="Type LIC ID here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="AnnualRenewableDate" class="mb-2 black bold">Annual
+                                                        Renewable
+                                                        Date</label>
+                                                    <div class="dashboard-date style--two">
+                                                        <span class="input-group-addon">
+                                                            <img src="/public/assets/img/svg/calender.svg" alt=""
+                                                                class="svg">
+                                                        </span>
+                                                        <input autocomplete="off" type="text" name="AnnualRenewableDate"
+                                                            id="AnnualRenewableDate" placeholder="Select Date" />
+                                                        <div class="invalid-feedback">
+                                                            Oops! Not a valid information
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Date Picker -->
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                            </div>
+
+                                            <div class="col-lg-6">
+                                                <h4 class="font-20 mb-20">PF Information</h4>
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label class="mb-2 font-14 black bold">PF Applicable</label>
+                                                    <div class="d-flex align-items-center">
+                                                        <!-- Custom Checkbox -->
+                                                        <label class="custom-checkbox position-relative mr-3">
+                                                            <input type="checkbox" checked id="PFApplicable"
+                                                                name="PFApplicable">
+                                                            <span class="checkmark"></span>
+                                                        </label>
+                                                        <!-- End Custom Checkbox -->
+                                                        <div class="input-group addon">
+                                                            <div class="input-group-prepend">
+                                                                <div class="input-group-text px-3 black bold">PF No.
+                                                                </div>
+                                                            </div>
+                                                            <input type="text" class="form-control" id="FPFNo"
+                                                                name="FPFNo" placeholder="Type PF No here">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                                <div class="row">
+                                                    <div class="col-lg-6">
+                                                        <div class="form-group mb-4">
+                                                            <!-- Form Group -->
+                                                            <label class="mb-2 font-14 black bold">PF Joining
+                                                                Date</label>
+                                                            <!-- Date Picker -->
+                                                            <div class="dashboard-date style--two">
+                                                                <span class="input-group-addon">
+                                                                    <img src="/public/assets/img/svg/calender.svg"
+                                                                        alt="" class="svg">
+                                                                </span>
+                                                                <input type="text" name="FPFJoiningDate"
+                                                                    id="FPFJoiningDate" placeholder="Select Date" />
+                                                                <div class="invalid-feedback">
+                                                                    Oops! Not a valid information
+                                                                </div>
+                                                            </div>
+                                                            <!-- End Date Picker -->
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6">
+                                                        <!-- Form Group -->
+                                                        <div class="form-group mb-4">
+                                                            <label class="mb-2 font-14 black bold">PF Last
+                                                                Date</label>
+                                                            <!-- Date Picker -->
+                                                            <div class="dashboard-date style--two">
+                                                                <span class="input-group-addon">
+                                                                    <img src="/public/assets/img/svg/calender.svg"
+                                                                        alt="" class="svg">
+                                                                </span>
+                                                                <input type="text" name="FPFLastDate" id="FPFLastDate"
+                                                                    placeholder="Select Date" />
+                                                                <div class="invalid-feedback">
+                                                                    Oops! Not a valid information
+                                                                </div>
+                                                            </div>
+                                                            <!-- End Date Picker -->
+                                                        </div>
+                                                    </div>
+                                                    <div>
+                                                    </div>
+                                                </div>
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label class="mb-2 font-14 black bold">Pension
+                                                        Applicable</label>
+                                                    <div class="d-flex align-items-center">
+                                                        <!-- Custom Checkbox -->
+                                                        <label class="custom-checkbox position-relative mr-3">
+                                                            <input type="checkbox" checked id="PensionApplicable"
+                                                                name="PensionApplicable">
+                                                            <span class="checkmark"></span>
+                                                        </label>
+                                                        <!-- End Custom Checkbox -->
+                                                        <div class="input-group addon">
+                                                            <div class="input-group-prepend">
+                                                                <!-- <div class="input-group-text px-3 black bold">Pension Joining Date</div> -->
+                                                            </div>
+                                                            <!-- <input type="text" class="form-control" id="FPFNo" name="FPFNo" placeholder="Type PF No here"> -->
+                                                            <!-- Date Picker -->
+                                                            <div class="dashboard-date style--two ">
+                                                                <span class="input-group-addon">
+                                                                    <img src="/public/assets/img/svg/calender.svg"
+                                                                        alt="" class="svg">
+                                                                </span>
+                                                                <input type="text" name="FPensionJoiningDate"
+                                                                    id="FPensionJoiningDate"
+                                                                    placeholder="Select Joining Date" />
+                                                                <div class="invalid-feedback">
+                                                                    Oops! Not a valid information
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                                <h4 class="font-20 mb-20">ESI Information</h4>
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label class="mb-2 font-14 black bold">ESI Applicable</label>
+                                                    <div class="d-flex align-items-center">
+                                                        <!-- Custom Checkbox -->
+                                                        <label class="custom-checkbox position-relative mr-3">
+                                                            <input type="checkbox" checked id="ESIApplicable"
+                                                                name="ESIApplicable">
+                                                            <span class="checkmark"></span>
+                                                        </label>
+                                                        <!-- End Custom Checkbox -->
+                                                        <div class="input-group addon">
+                                                            <div class="input-group-prepend">
+                                                                <div class="input-group-text px-3 black bold">ESI No
+                                                                </div>
+                                                            </div>
+                                                            <input type="text" class="form-control" id="ESINo"
+                                                                name="ESINo" placeholder="Type PF No here">
+                                                            <div class="invalid-feedback">
+                                                                Oops! Not a valid information
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Form Group -->
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-lg-6">
+                                                        <div class="form-group mb-4">
+                                                            <!-- Form Group -->
+                                                            <label class="mb-2 font-14 black bold">ESI Joining
+                                                                Date</label>
+                                                            <!-- Date Picker -->
+                                                            <div class="dashboard-date style--two">
+                                                                <span class="input-group-addon">
+                                                                    <img src="/public/assets/img/svg/calender.svg"
+                                                                        alt="" class="svg">
+                                                                </span>
+                                                                <input type="text" name="ESIJoiningDate"
+                                                                    id="ESIJoiningDate" placeholder="Select Date" />
+                                                                <div class="invalid-feedback">
+                                                                    Oops! Not a valid information
+                                                                </div>
+                                                            </div>
+                                                            <!-- End Date Picker -->
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6">
+                                                        <div class="form-group mb-4">
+                                                            <!-- Form Group -->
+                                                            <label class="mb-2 font-14 black bold">ESI Last
+                                                                Date</label>
+                                                            <!-- Date Picker -->
+                                                            <div class="dashboard-date style--two">
+                                                                <span class="input-group-addon">
+                                                                    <img src="/public/assets/img/svg/calender.svg"
+                                                                        alt="" class="svg">
+                                                                </span>
+                                                                <input type="text" name="ESILastDate" id="ESILastDate"
+                                                                    placeholder="Select Date" />
+                                                                <div class="invalid-feedback">
+                                                                    Oops! Not a valid information
+                                                                </div>
+                                                            </div>
+                                                            <!-- End Date Picker -->
+                                                        </div>
+                                                    </div>
+                                                    <div>
+                                                    </div>
+                                                </div>
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="LocalOffice" class="mb-2 bold">Local Office</label>
+                                                    <input type="text" class="theme-input-style" id="LocalOffice"
+                                                        name="LocalOffice" placeholder="Type PF No here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                                <!-- Form Group -->
+                                                <div class="form-group mb-4">
+                                                    <label for="ESIDispensary" class="mb-2 bold">ESI
+                                                        Dispensary</label>
+                                                    <input type="text" class="theme-input-style" id="ESIDispensary"
+                                                        name="ESIDispensary" placeholder="Type PF No here">
+                                                    <div class="invalid-feedback">
+                                                        Oops! Not a valid information
+                                                    </div>
+                                                </div>
+                                                <!-- End Form Group -->
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <!-- End Address -->
+                                </div>
+
+                                <div id="stepp-3" class="tab-pane p-0" role="tabpanel">
+                                    <div class="col-xl-12">
+                                        <!-- Form Element -->
+                                        <div class="form-element py-30 mb-30">
+                                            <!-- Repeater Heading -->
+                                            <div class="repeater-heading">
+                                                <h4 class="font-20 mb-4">Family Members List</h4>
+                                            </div>
+                                            <!-- Repeater Html Start -->
+                                            <div data-repeater-list="group-a">
+                                                <div class="row">
+                                                    <div class="col-md-11">
+                                                        <div class="row">
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-2">
+                                                                <label for="FamilyMembersName"
+                                                                    class="bold mb-2">Name</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-2">
+                                                                <label for="RelationWith" class="bold mb-2">Relation
+                                                                    With</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-3">
+                                                                <label for="FamilyMembersDOB" class="bold mb-2">Date
+                                                                    Of
+                                                                    Birth</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-2">
+                                                                <label for="Residing" class="bold mb-2">Residing</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-3">
+                                                                <label for="FamilyMembersRemarks"
+                                                                    class="bold mb-2">Remarks</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Repeater Items -->
+                                                <div data-repeater-item>
+                                                    <!-- Repeater Content -->
+                                                    <div class="item-content align-items-center row">
+                                                        <div class="col-md-11">
+                                                            <div class="row">
+                                                                <!-- Form Group -->
+                                                                <div class="form-group mb-20 col-md-2">
+                                                                    <input type="text" class="form-control"
+                                                                        id="FamilyMembersName" name="FamilyMembersName"
+                                                                        placeholder="Type Your Name">
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="form-group mb-20 col-md-2">
+                                                                    <input type="text" class="form-control"
+                                                                        id="RelationWith" name="RelationWith"
+                                                                        placeholder="Type Relation With">
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="mb-md-20 col-md-3">
+                                                                    <!-- Date Picker -->
+                                                                    <div class="dashboard-date style--two">
+                                                                        <span class="input-group-addon">
+                                                                            <img src="/public/assets/img/svg/calender.svg"
+                                                                                alt="" class="svg">
+                                                                        </span>
+                                                                        <input autocomplete="off" type="text"
+                                                                            name="FamilyMembersDOB"
+                                                                            id="FamilyMembersDOB"
+                                                                            placeholder="Select Date Of Birth" />
+                                                                        <div class="invalid-feedback">
+                                                                            Oops! Not a valid information
+                                                                        </div>
+                                                                    </div>
+                                                                    <!-- End Date Picker -->
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="mb-md-20 col-md-2">
+                                                                    <select class="form-control" id="Residing"
+                                                                        name="Residing"
+                                                                        placeholder="Whether Residing With Him Or NOT">
+                                                                        <option value=" ">Whether Residing With
+                                                                            Him Or NO
+                                                                        </option>
+                                                                        <option value="yes">YES</option>
+                                                                        <option value="no">NO</option>
+                                                                    </select>
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="mb-md-20 col-md-3">
+                                                                    <input type="text" class="form-control"
+                                                                        id="FamilyMembersRemarks"
+                                                                        name="FamilyMembersRemarks"
+                                                                        placeholder="Type Remarks">
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-1 mb-20">
+                                                            <!-- Repeater Remove Btn -->
+                                                            <div class="repeater-remove-btn">
+                                                                <button data-repeater-delete
+                                                                    class="remove-btn bg-transparent">
+                                                                    <img src="/public/assets/img/svg/remove.svg" alt=""
+                                                                        class="svg">
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <!-- End Repeater Items -->
+
+
+
+                                            </div>
+                                            <!-- Repeater End -->
+                                            <div class="mt-md-2">
+                                                <button data-repeater-create type="button"
+                                                    class="repeater-add-btn btn-circle position-relative">
+                                                    <img src="/public/assets/img/svg/plus_white.svg" alt="" class="svg">
+                                                </button>
+                                                <span class="bold c2 ml-1">Add New</span>
+                                            </div>
+                                        </div>
+                                        <!-- End Form Element -->
+                                    </div>
+                                </div>
+                                <div id="stepp-4" class="tab-pane p-0" role="tabpanel">
+                                    <div class="col-xl-12">
+                                        <!-- Form Element -->
+                                        <div class="form-element py-30 mb-30">
+                                            <!-- Repeater Heading -->
+                                            <div class="repeater-heading">
+                                                <h4 class="font-20 mb-4">Nominees</h4>
+                                            </div>
+                                            <!-- Repeater Html Start -->
+                                            <div data-repeater-list="group-a">
+                                                <div class="row">
+                                                    <div class="col-md-11">
+                                                        <div class="row">
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-2">
+                                                                <label for="FamilyMembersName"
+                                                                    class="bold mb-2">Name</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-2">
+                                                                <label for="RelationWith" class="bold mb-2">Relation
+                                                                    With</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-3">
+                                                                <label for="NFamilyMembersDOB" class="bold mb-2">Date
+                                                                    Of
+                                                                    Birth</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-2">
+                                                                <label for="Residing" class="bold mb-2">Residing</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+                                                            <!-- Form Group -->
+                                                            <div class="col-md-3">
+                                                                <label for="FamilyMembersRemarks"
+                                                                    class="bold mb-2">Remarks</label>
+                                                            </div>
+                                                            <!-- End Form Group -->
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Repeater Items -->
+                                                <div data-repeater-item>
+                                                    <!-- Repeater Content -->
+                                                    <div class="item-content align-items-center row">
+                                                        <div class="col-md-11">
+                                                            <div class="row">
+                                                                <!-- Form Group -->
+                                                                <div class="form-group mb-20 col-md-2">
+                                                                    <input type="text" class="form-control"
+                                                                        id="NomineesName" name="NomineesName"
+                                                                        placeholder="Type Your Name">
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="form-group mb-20 col-md-2">
+                                                                    <input type="text" class="form-control"
+                                                                        id="NomineesRelationWith"
+                                                                        name="NomineesRelationWith"
+                                                                        placeholder="Type Relation With">
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="mb-md-20 col-md-3">
+                                                                    <!-- Date Picker -->
+                                                                    <div class="dashboard-date style--two">
+                                                                        <span class="input-group-addon">
+                                                                            <img src="/public/assets/img/svg/calender.svg"
+                                                                                alt="" class="svg">
+                                                                        </span>
+                                                                        <input type="text"
+                                                                            name="NomineesFamilyMembersDOB"
+                                                                            id="NomineesFamilyMembersDOB"
+                                                                            placeholder="Select Date Of Birth" />
+                                                                        <div class="invalid-feedback">
+                                                                            Oops! Not a valid information
+                                                                        </div>
+                                                                    </div>
+                                                                    <!-- End Date Picker -->
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="mb-md-20 col-md-2">
+                                                                    <select class="form-control" id="NomineesResiding"
+                                                                        name="NomineesResiding"
+                                                                        placeholder="Whether Residing With Him Or NOT">
+                                                                        <option value=" ">Whether Residing With
+                                                                            Him Or NO
+                                                                        </option>
+                                                                        <option value="yes">YES</option>
+                                                                        <option value="no">NO</option>
+                                                                    </select>
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+
+                                                                <!-- Form Group -->
+                                                                <div class="mb-md-20 col-md-3">
+                                                                    <input type="text" class="form-control"
+                                                                        id="NomineesRemarks" name="NomineesRemarks"
+                                                                        placeholder="Type Remarks">
+                                                                    <div class="invalid-feedback">
+                                                                        Oops! Not a valid information
+                                                                    </div>
+                                                                </div>
+                                                                <!-- End Form Group -->
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-1 mb-20">
+                                                            <!-- Repeater Remove Btn -->
+                                                            <div class="repeater-remove-btn">
+                                                                <button data-repeater-delete
+                                                                    class="remove-btn bg-transparent">
+                                                                    <img src="/public/assets/img/svg/remove.svg" alt=""
+                                                                        class="svg">
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <!-- End Repeater Items -->
+                                            </div>
+                                            <!-- Repeater End -->
+                                            <div class="mt-md-2">
+                                                <button data-repeater-create type="button"
+                                                    class="repeater-add-btn btn-circle position-relative">
+                                                    <img src="/public/assets/img/svg/plus_white.svg" alt="" class="svg">
+                                                </button>
+                                                <span class="bold c2 ml-1">Add New</span>
+                                            </div>
+                                        </div>
+                                        <!-- End Form Element -->
+                                    </div>
+                                </div>
+
+                                <div id="stepp-5" class="tab-pane p-0" role="tabpanel">
+                                    <!-- Review-->
+                                    <div class="card-body p-0">
+                                        <h4 class="font-20 mb-20">Review</h4>
+
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <!-- Form Group -->
+                                                <div class="review-list mb-20">
+                                                    <span class="font-14 bold c4 mr-4">Name</span>
+                                                    <span class="black">Abrilay Khatun</span>
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                                <!-- Form Group -->
+                                                <div class="review-list mb-20">
+                                                    <span class="font-14 bold c4 mr-4">Email</span>
+                                                    <span class="black">username@email.com</span>
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                                <!-- Form Group -->
+                                                <div class="review-list mb-20">
+                                                    <span class="font-14 bold c4 mr-4">Phone</span>
+                                                    <span class="black">+25 6987 4521</span>
+                                                </div>
+                                                <!-- End Form Group -->
+                                            </div>
+
+                                            <div class="col-lg-6">
+                                                <!-- Form Group -->
+                                                <div class="review-list mb-20">
+                                                    <span class="font-14 bold c4 mr-4">Age</span>
+                                                    <span class="black">24</span>
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                                <!-- Form Group -->
+                                                <div class="review-list mb-20">
+                                                    <span class="font-14 bold c4 mr-4">Gender</span>
+                                                    <span class="black">Male</span>
+                                                </div>
+                                                <!-- End Form Group -->
+
+                                                <!-- Form Group -->
+                                                <div class="review-list mb-20">
+                                                    <span class="font-14 bold c4 mr-4">Address</span>
+                                                    <span class="black">Melbourne 3000, VIC, Australia</span>
+                                                </div>
+                                                <!-- End Form Group -->
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <!-- End Review -->
+                                </div>
+                                <div id="stepp-6" class="tab-pane" role="tabpanel">
+                                    <!-- Button Group -->
+                                    <div class="button-group pt-1">
+                                        <button type="submit" class="btn long">Submit</button>
+                                        <button type="reset"
+                                            class="link-btn bg-transparent ml-3 soft-pink">Cancel</button>
+                                    </div>
+                                    <!-- End Button Group -->
+                                    <!-- <div class="step-done">
+                                        <span class="btn-circle done"><i class="icofont-check"></i></span>
+                                        <h2 class="text_color font-30 mb-20">Done Successfully!</h2>
+                                        <p>Integer ac interdum lacus. Nunc porta semper lacus a varius. Pellentesque
+                                            habitant
+                                            morbi tristique senectus.</p>
+                                    </div> -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- End Form -->
+
+
+                        <!-- End Form -->
+                    </div>
+                    <!-- End Input States -->
+                </div>
+            </div>
+            </form>
+            </div>
+
+
+
+
+
+
+
+            <% include ../../partials/footer%>
+                <% include ../../partials/page-footers/masters/employee-details%>
